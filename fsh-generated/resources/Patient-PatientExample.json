@@ -173,15 +173,53 @@
       }
     },
     {
-      "url": "https://fhir.cqdg.ca/StructureDefinition/QCEthnicity",
-      "valueCodeableConcept": {
-        "coding": [
-          {
-            "code": "Arab",
-            "system": "https://fhir.cqdg.ca/CodeSystem/qc-ethnicity"
+      "extension": [
+        {
+          "url": "ethnicity",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "French Canadian",
+                "system": "https://fhir.cqdg.ca/CodeSystem/ethnicity",
+                "display": "French Canadian"
+              }
+            ]
           }
-        ]
-      }
+        },
+        {
+          "url": "ethnicityCollectionMethod",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "Self-identified",
+                "system": "https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method",
+                "display": "Self-identified"
+              }
+            ]
+          }
+        },
+        {
+          "url": "ethnicity",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "Another Ethnic or Cultural Origin",
+                "system": "https://fhir.cqdg.ca/CodeSystem/ethnicity",
+                "display": "Another Ethnic or Cultural Origin"
+              }
+            ]
+          }
+        },
+        {
+          "url": "ethnicityAnotherCategory",
+          "valueString": "Lebanese"
+        },
+        {
+          "url": "ethnicityAnotherCategory",
+          "valueString": "Italian"
+        }
+      ],
+      "url": "https://fhir.cqdg.ca/StructureDefinition/Ethnicity"
     }
   ],
   "identifier": [

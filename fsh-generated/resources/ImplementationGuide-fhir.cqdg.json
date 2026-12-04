@@ -161,6 +161,22 @@
       },
       {
         "reference": {
+          "reference": "CodeSystem/ethnicity"
+        },
+        "name": "Ferlab.bio CodeSystem/ethnicity",
+        "description": "This code system defines standardized categories for documenting a participant's ethnic or cultural origin within clinical and research datasets.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "CodeSystem/ethnicity-collection-method"
+        },
+        "name": "Ferlab.bio CodeSystem/ethnicity-collection-method",
+        "description": "This code system defines standardized methods for collecting or recording a participant's ethnicity information in clinical and research settings.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "CodeSystem/experimental-strategy"
         },
         "name": "Ferlab.bio CodeSystem/experimental-strategy",
@@ -213,14 +229,6 @@
         },
         "name": "Ferlab.bio CodeSystem/profiling-resolution",
         "description": "Resolution at which the experiment profiles the sample.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "CodeSystem/qc-ethnicity"
-        },
-        "name": "Ferlab.bio CodeSystem/qc-ethnicity",
-        "description": "Classification of people living in Quebec in a named category of humans sharing a common history, geographic origin or nationality. The ethnic codes used to represent these concepts are based on a list provided by the genomic sequencing center",
         "exampleBoolean": false
       },
       {
@@ -545,6 +553,14 @@
       },
       {
         "reference": {
+          "reference": "StructureDefinition/Ethnicity"
+        },
+        "name": "Ferlab.bio Extension/ethnicity",
+        "description": "ethnicity for cqdg project",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/expectedStudyContent"
         },
         "name": "Ferlab.bio Extension/expectedStudyContent",
@@ -581,14 +597,6 @@
         },
         "name": "Ferlab.bio Extension/population-info",
         "description": "Population Info Extension",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/QCEthnicity"
-        },
-        "name": "Ferlab.bio Extension/qc-ethnicity",
-        "description": "qc ethnicity for cqdg project",
         "exampleBoolean": false
       },
       {
@@ -913,6 +921,22 @@
       },
       {
         "reference": {
+          "reference": "ValueSet/ethnicity-vs"
+        },
+        "name": "Ferlab.bio ValueSet/ethnicity",
+        "description": "Ethnicity ValueSet",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/ethnicity-collection-method-vs"
+        },
+        "name": "Ferlab.bio ValueSet/ethnicity-collection-method",
+        "description": "Ethnicity Collection Method ValueSet",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ValueSet/experimental-strategy-vs"
         },
         "name": "Ferlab.bio ValueSet/experimental-strategy",
@@ -973,14 +997,6 @@
         },
         "name": "Ferlab.bio ValueSet/population",
         "description": "Population ValueSet",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/qc-ethnicity-vs"
-        },
-        "name": "Ferlab.bio ValueSet/qa-ethnicity",
-        "description": "QCEthnicity ValueSet",
         "exampleBoolean": false
       },
       {

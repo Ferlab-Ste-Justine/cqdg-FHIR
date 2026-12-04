@@ -27,7 +27,9 @@ Usage: #example
 * extension[sexAtBirth].extension[sexAtBirthAnotherCategory].valueString = "Fluff sex"
 * extension[sexAtBirth].extension[sexAtBirthCollectionMethod].valueCodeableConcept = sex-at-birth-collection-method#"Missing - Not provided" "Missing - Not provided"
 
-* extension[race].extension[race].valueCodeableConcept = qc-race#"Black" "Black"
+* extension[race].extension[race][0].valueCodeableConcept = qc-race#"Black" "Black"
+* extension[race].extension[race][1].valueCodeableConcept = qc-race#"East Asian" "East Asian"
+* extension[race].extension[race][2].valueCodeableConcept = qc-race#"Another Racial Category" "Another Racial Category"
 * extension[race].extension[raceAnotherCategory].valueString = "Fluff"
 * extension[race].extension[raceCollectionMethod].valueCodeableConcept = race-collection-method#"Socially assigned" "Socially assigned"
 

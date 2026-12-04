@@ -1,52 +1,52 @@
-CodeSystem: QCEthnicityCodeSystem
-Id: qc-ethnicity
-Title: "Ferlab.bio CodeSystem/qc-ethnicity"
-Description: "Classification of people living in Quebec in a named category of humans sharing a common history, geographic origin or nationality. The ethnic codes used to represent these concepts are based on a list provided by the genomic sequencing center"
+CodeSystem: EthnicityCodeSystem
+Id: ethnicity
+Title: "Ferlab.bio CodeSystem/ethnicity"
+Description: "This code system defines standardized categories for documenting a participant's ethnic or cultural origin within clinical and research datasets."
 
-* ^url = "https://fhir.cqdg.ca/CodeSystem/qc-ethnicity"
+* ^url = "https://fhir.cqdg.ca/CodeSystem/ethnicity"
 * ^experimental = false
 * ^caseSensitive = true
 
-* #"French Canadian" "French Canadian" "Descendants of the First Nations of the St. Lawrence Valley"
+* #"French Canadian" "French Canadian"
 * #"French Canadian" ^designation.language = #fr
-* #"French Canadian" ^designation.value = "Canadien Francais"
+* #"French Canadian" ^designation.value = "Canadien français"
 
-* #"English Canadian" "English Canadian" "Descendants of the First Nations of the St. Lawrence Valley"
+* #"English Canadian" "English Canadian"
 * #"English Canadian" ^designation.language = #fr
-* #"English Canadian" ^designation.value = "Canadien Anglais"
-
-* #"First Nation, Inuit, Metis" "First Nation, Inuit, Metis" "Person who are descendants of the natives or the indigenous peoples of the Americas"
-* #"First Nation, Inuit, Metis" ^designation.language = #fr
-* #"First Nation, Inuit, Metis" ^designation.value = "Premières Nations, Métis et Inuits du Canada"
-
-* #"European" "European" "Anyone from or whose ancestors originate from the European continent (excluding French Canadians)."
-* #"European" ^designation.language = #fr
-* #"European" ^designation.value = "Caucasien Européen"
+* #"English Canadian" ^designation.value = "Canadien anglais"
 
 * #"Arab" "Arab"
 * #"Arab" ^designation.language = #fr
 * #"Arab" ^designation.value = "Arabe"
 
-* #"Latin American" "Latin American" "Canadian or Quebecois who are descendants of people from Latin America"
-* #"Latin American" ^designation.language = #fr
-* #"Latin American" ^designation.value = "Hispanique"
+* #"Haitian" "Haitian"
+* #"Haitian" ^designation.language = #fr
+* #"Haitian" ^designation.value = "Haïtien"
 
-* #"African or Caribbean" "African or Caribbean" "Person belonging to ethnic group with total or partial ancestry from any of the black racial groups of Africa."
-* #"African or Caribbean" ^designation.language = #fr
-* #"African or Caribbean" ^designation.value = "Africain ou caribéen"
+* #"Another Ethnic or Cultural Origin" "Another Ethnic or Cultural Origin"
+* #"Another Ethnic or Cultural Origin" ^designation.language = #fr
+* #"Another Ethnic or Cultural Origin" ^designation.value = "Autre origine ethnique ou culturelle"
 
-* #"East and Southeast Asian" "East and Southeast Asian" "Canadian or Quebecois who are descendants of people from east and southeast asia"
-* #"East and Southeast Asian" ^designation.language = #fr
-* #"East and Southeast Asian" ^designation.value = "Asiatique de l'est et du sud-est"
+* #"Do not know" "Do not know"
+* #"Do not know" ^designation.language = #fr
+* #"Do not know" ^designation.value = "Ne sais pas"
 
-* #"South Asian" "South Asian" "Canadian or Quebecois who are descendants of people from south asia"
-* #"South Asian" ^designation.language = #fr
-* #"South Asian" ^designation.value = "Asiatique du sud"
+* #"Prefer not to answer" "Prefer not to Answer"
+* #"Prefer not to answer" ^designation.language = #fr
+* #"Prefer not to answer" ^designation.value = "Préfère ne pas répondre"
 
-* #"Mixted" "Mixted" "Individual descending from more than one ethnic group"
-* #"Mixted" ^designation.language = #fr
-* #"Mixted" ^designation.value = "Mixte"
+* #"Missing - Unknown" "Missing - Unknown"
+* #"Missing - Unknown" ^designation.language = #fr
+* #"Missing - Unknown" ^designation.value = "Manquant - Inconnu"
 
-* #"Other" "Other" "Other ethnicity"
-* #"Other" ^designation.language = #fr
-* #"Other" ^designation.value = "Autre"
+* #"Missing - Not collected" "Missing - Not Collected"
+* #"Missing - Not collected" ^designation.language = #fr
+* #"Missing - Not collected" ^designation.value = "Manquant - Non recueilli"
+
+* #"Missing - Not provided" "Missing - Not Provided"
+* #"Missing - Not provided" ^designation.language = #fr
+* #"Missing - Not provided" ^designation.value = "Manquant - Non fourni"
+
+* #"Missing - Restricted access" "Missing - Restricted Access"
+* #"Missing - Restricted access" ^designation.language = #fr
+* #"Missing - Restricted access" ^designation.value = "Manquant - Accès restreint"

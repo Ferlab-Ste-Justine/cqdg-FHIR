@@ -13,13 +13,14 @@ Title: "Ferlab.bio StructureDefinition/cqdg-patient"
 * extension contains
     AgeOfDeath named ageOfDeath 0..1 and
     AgeAtRecruitment named ageAtRecruitment 0..1 and
-    QCEthnicity named ethnicity 0..1 and
+    Ethnicity named ethnicity 0..1 and
     Gender named gender 1..1 and
     SexAtBirth named sexAtBirth 1..1 and
     Race named race 1..1 and
     VitalStatus named vitalStatus 1..1
 
-* extension[ethnicity].valueCodeableConcept from qc-ethnicity-vs
+* extension[ethnicity].extension[ethnicity].valueCodeableConcept from ethnicity-vs
+* extension[ethnicity].extension[ethnicityCollectionMethod].valueCodeableConcept from ethnicity-collection-method-vs
 
 * extension[gender].extension[gender].valueCodeableConcept from qc-gender-vs
 * extension[gender].extension[genderCollectionMethod].valueCodeableConcept from gender-collection-method-vs

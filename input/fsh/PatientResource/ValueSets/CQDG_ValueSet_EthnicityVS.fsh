@@ -1,6 +1,6 @@
-ValueSet: QCEthnicityVS
-Id: qc-ethnicity-vs
-Title: "Ferlab.bio ValueSet/qa-ethnicity"
+ValueSet: EthnicityVS
+Id: ethnicity-vs
+Title: "Ferlab.bio ValueSet/ethnicity"
 
-* ^description = "QCEthnicity ValueSet"
-* include codes from system qc-ethnicity
+* ^description = "Ethnicity ValueSet"
+* include codes from system ethnicity

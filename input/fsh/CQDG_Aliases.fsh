@@ -9,7 +9,6 @@ Alias: $LOINC = http://loinc.org
 Alias: $ICD10CA = http://terminology.hl7.org/CodeSystem/icd10-CA                // TO DO: à valider
 Alias: $MONDO = http://purl.obolibrary.org/obo/mondo.owl                        // TO DO: convertir les fichiers .owl
 Alias: $DUO = http://purl.obolibrary.org/obo/duo.owl                            // TO DO: convertir les fichiers .owl
-Alias: $QCETH = https://fhir.cqdg.ca/CodeSystem/qc-ethnicity
 Alias: $AGEONSET = https://fhir.cqdg.ca/CodeSystem/age-at-onset
 Alias: $DISEASESAT = https://fhir.cqdg.ca/CodeSystem/disease-status
 Alias: $NCIThesaurus = http://purl.obolibrary.org/obo/ncit.owl

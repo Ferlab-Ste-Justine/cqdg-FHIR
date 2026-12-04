@@ -14,6 +14,8 @@
 [DiseaseStatusCS]: CodeSystem-disease-status.html
 [DocumentFormat]: CodeSystem-document-format.html
 [DUOCodes]: CodeSystem-duo-codes.html
+[EthnicityCodeSystem]: CodeSystem-ethnicity.html
+[EthnicityCollectionMethod]: CodeSystem-ethnicity-collection-method.html
 [ExperimentalStrategy]: CodeSystem-experimental-strategy.html
 [FamilyType]: CodeSystem-family-type.html
 [QCGender]: CodeSystem-qc-gender.html
@@ -21,7 +23,6 @@
 [GenomeBuild]: CodeSystem-genome-build.html
 [Population]: CodeSystem-population.html
 [ProfilingResolution]: CodeSystem-profiling-resolution.html
-[QCEthnicityCodeSystem]: CodeSystem-qc-ethnicity.html
 [RaceCodeSystem]: CodeSystem-qc-race.html
 [RaceCollectionMethod]: CodeSystem-race-collection-method.html
 [RelationshipToProbandCodeSystem]: CodeSystem-relationship-to-proband.html
@@ -62,12 +63,12 @@
 [StudyDesignExtension]: StructureDefinition-StudyDesignExtension.html
 [DataCollectionMethodExtension]: StructureDefinition-DataCollectionMethodExtension.html
 [Dataset]: StructureDefinition-datasetExtension.html
+[Ethnicity]: StructureDefinition-Ethnicity.html
 [ResearchStudyExpectedContent]: StructureDefinition-expectedStudyContent.html
 [FileMd5SumExtension]: StructureDefinition-FileMd5SumExtension.html
 [FullSizeExtension]: StructureDefinition-FullSizeExtension.html
 [Gender]: StructureDefinition-Gender.html
 [PopulationInfo]: StructureDefinition-population-info.html
-[QCEthnicity]: StructureDefinition-QCEthnicity.html
 [Race]: StructureDefinition-Race.html
 [ResearchProgram]: StructureDefinition-research-program.html
 [ResearchProgramContact]: StructureDefinition-research-program-contact.html
@@ -108,6 +109,8 @@
 [DataTypeVS]: ValueSet-data-type-vs.html
 [CQDGDiagnosisVS]: ValueSet-cqdg-diagnosis-vs.html
 [DiseaseStatusVS]: ValueSet-disease-status-vs.html
+[EthnicityVS]: ValueSet-ethnicity-vs.html
+[EthnicityCollectionMethodVS]: ValueSet-ethnicity-collection-method-vs.html
 [ExperimentalStrategyVS]: ValueSet-experimental-strategy-vs.html
 [FamilyTypeVS]: ValueSet-family-type-vs.html
 [FileFormat]: ValueSet-file-format.html
@@ -116,7 +119,6 @@
 [GenomeBuildVS]: ValueSet-genome-build-vs.html
 [PhenotypeVS]: ValueSet-phenotype-vs.html
 [PopulationVS]: ValueSet-population-vs.html
-[QCEthnicityVS]: ValueSet-qc-ethnicity-vs.html
 [RaceVS]: ValueSet-race-vs.html
 [RaceCollectionMethodVS]: ValueSet-race-collection-method-vs.html
 [RelationshipToProband]: ValueSet-relationship-to-proband-vs.html

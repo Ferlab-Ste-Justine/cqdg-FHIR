@@ -13,13 +13,14 @@ CodeSystem-data-type.json                                       DataType        
 CodeSystem-disease-status.json                                  DiseaseStatusCS                           CodeSystem  ObservationResource/CodeSystems/CQDG_CodeSystem_DiseaseStatus.fsh                 1 - 20
 CodeSystem-document-format.json                                 DocumentFormat                            CodeSystem  DocumentReferenceResource/CodeSystems/CQDG_CodeSystem_DocumentFormat.fsh          1 - 92
 CodeSystem-duo-codes.json                                       DUOCodes                                  CodeSystem  ResearchStudyResource/CodeSystem/CQDG_CodeSystem_DUOCodes.fsh                     1 - 78
+CodeSystem-ethnicity-collection-method.json                     EthnicityCollectionMethod                 CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_EthnicityCollectionMethod.fsh         1 - 22
+CodeSystem-ethnicity.json                                       EthnicityCodeSystem                       CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_Ethnicity.fsh                         1 - 52
 CodeSystem-experimental-strategy.json                           ExperimentalStrategy                      CodeSystem  TaskResource/CodeSystems/CQDG_CodeSystem_ExperimentalStrategy.fsh                 1 - 76
 CodeSystem-family-type.json                                     FamilyType                                CodeSystem  GroupResource/CodeSystems/CQDG_CodeSystem_FamilyType.fsh                          1 - 24
 CodeSystem-gender-collection-method.json                        GenderCollectionMethod                    CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_GenderCollectionMethod.fsh            1 - 20
 CodeSystem-genome-build.json                                    GenomeBuild                               CodeSystem  TaskResource/CodeSystems/CQDG_CodeSystem_GenomeBuild.fsh                          1 - 16
 CodeSystem-population.json                                      Population                                CodeSystem  ResearchStudyResource/CodeSystem/CQDG_CodeSystem_Population.fsh                   1 - 16
 CodeSystem-profiling-resolution.json                            ProfilingResolution                       CodeSystem  TaskResource/CodeSystems/CQDG_CodeSystem_ProfilingResolution.fsh                  1 - 32
-CodeSystem-qc-ethnicity.json                                    QCEthnicityCodeSystem                     CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_Ethnicity.fsh                         1 - 52
 CodeSystem-qc-gender.json                                       QCGender                                  CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_Gender.fsh                            2 - 45
 CodeSystem-qc-race.json                                         RaceCodeSystem                            CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_Race.fsh                              1 - 38
 CodeSystem-race-collection-method.json                          RaceCollectionMethod                      CodeSystem  PatientResource/CodeSystems/CQDG_CodeSystem_RaceColectionMethod.fsh               1 - 22
@@ -44,7 +45,7 @@ Observation-ObservationFamilyRelationshipExample.json           ObservationFamil
 Observation-ObservationPhenotypeExample.json                    ObservationPhenotypeExample               Instance    ObservationResource/CQDG_Profile_Observation_Example.fsh                          2 - 15
 Observation-ObservationTumorNormalDesignationExample.json       ObservationTumorNormalDesignationExample  Instance    ObservationResource/CQDG_Profile_Observation_Example.fsh                          60 - 73
 Organization-OrganizationExample.json                           OrganizationExample                       Instance    OrganizationResource/CQDG_Profile_Organization_example.fsh                        1 - 9
-Patient-PatientExample.json                                     PatientExample                            Instance    PatientResource/CQDG_Profile_Patient_Example.fsh                                  1 - 36
+Patient-PatientExample.json                                     PatientExample                            Instance    PatientResource/CQDG_Profile_Patient_Example.fsh                                  1 - 40
 ResearchStudy-ResearchStudyExample.json                         ResearchStudyExample                      Instance    ResearchStudyResource/CQDG_Profile_ResearchStudy_Example.fsh                      1 - 75
 Specimen-SpecimenExample.json                                   SpecimenExample                           Instance    SpecimenResource/CQDG_Profile_Specimen_example.fsh                                2 - 36
 StructureDefinition-AccessLimitations.json                      AccessLimitations                         Extension   ResearchStudyResource/Extensions/CQDG_Extension_AccessLimitations.fsh             1 - 8
@@ -61,10 +62,10 @@ StructureDefinition-CancerBiospecimenAnatomicLocation.json      CancerBiospecime
 StructureDefinition-CancerBiospecimenType.json                  CancerBiospecimenType                     Extension   SpecimenResource/Extensions/CQDG_Extension_CancerBiospecimenType.fsh              1 - 6
 StructureDefinition-DataCategoryExtension.json                  DataCategoryExtension                     Extension   ResearchStudyResource/Extensions/CQDG_Extension_DataCategory.fsh                  1 - 7
 StructureDefinition-DataCollectionMethodExtension.json          DataCollectionMethodExtension             Extension   ResearchStudyResource/Extensions/CQDG_Extension_DataCollectionMethod.fsh          1 - 7
+StructureDefinition-Ethnicity.json                              Ethnicity                                 Extension   PatientResource/Extensions/CQDG_Extension_Ethnicity.fsh                           1 - 8
 StructureDefinition-FileMd5SumExtension.json                    FileMd5SumExtension                       Extension   DocumentReferenceResource/Extensions/CQDG_Extension_File-Md5-Sum.fsh              1 - 5
 StructureDefinition-FullSizeExtension.json                      FullSizeExtension                         Extension   DocumentReferenceResource/Extensions/CQDG_Extension_Full-Size.fsh                 1 - 5
 StructureDefinition-Gender.json                                 Gender                                    Extension   PatientResource/Extensions/CQDG_Extension_Gender.fsh                              1 - 8
-StructureDefinition-QCEthnicity.json                            QCEthnicity                               Extension   PatientResource/Extensions/CQDG_Extension_QCEthnicity.fsh                         1 - 5
 StructureDefinition-Race.json                                   Race                                      Extension   PatientResource/Extensions/CQDG_Extension_Race.fsh                                1 - 8
 StructureDefinition-Restricted.json                             Restricted                                Extension   ResearchStudyResource/Extensions/CQDG_Extension_Restricted.fsh                    1 - 5
 StructureDefinition-SexAtBirth.json                             SexAtBirth                                Extension   PatientResource/Extensions/CQDG_Extension_SexAtBirth.fsh                          1 - 8
@@ -78,7 +79,7 @@ StructureDefinition-cqdg-document-reference.json                CQDGDocumentRefe
 StructureDefinition-cqdg-group.json                             CQDGGroup                                 Profile     GroupResource/CQDG_Profile_Group.fsh                                              1 - 10
 StructureDefinition-cqdg-observation-group.json                 CQDGObservationGroup                      Profile     ObservationResource/CQDG_Profile_Observation.fsh                                  1 - 8
 StructureDefinition-cqdg-organization.json                      CQDGOrganization                          Profile     OrganizationResource/CQDG_Profile_Organization.fsh                                1 - 5
-StructureDefinition-cqdg-patient.json                           CQDGPatient                               Profile     PatientResource/CQDG_Profile_Patient.fsh                                          1 - 33
+StructureDefinition-cqdg-patient.json                           CQDGPatient                               Profile     PatientResource/CQDG_Profile_Patient.fsh                                          1 - 34
 StructureDefinition-cqdg-program.json                           CQDG_Program                              Profile     ListProgram/CQDG_Profile_Program.fsh                                              1 - 11
 StructureDefinition-cqdg-research-study.json                    CQDGResearchStudy                         Profile     ResearchStudyResource/CQDG_Profile_ResearchStudy.fsh                              1 - 36
 StructureDefinition-cqdg-specimen.json                          CQDGSpecimen                              Profile     SpecimenResource/CQDG_Profile_Specimen.fsh                                        1 - 20
@@ -109,6 +110,8 @@ ValueSet-data-category-vs.json                                  DataCategoryVS  
 ValueSet-data-collection-method-vs.json                         DataCollectionMethodVS                    ValueSet    ResearchStudyResource/ValueSets/CQDG_ValueSet_DataCollectionMethodVS.fsh          1 - 7
 ValueSet-data-type-vs.json                                      DataTypeVS                                ValueSet    DocumentReferenceResource/ValueSets/CQDG_ValueSet_DataTypeVS.fsh                  1 - 6
 ValueSet-disease-status-vs.json                                 DiseaseStatusVS                           ValueSet    ObservationResource/ValueSets/CQDG_ValueSet_DiseaseStatus.fsh                     1 - 7
+ValueSet-ethnicity-collection-method-vs.json                    EthnicityCollectionMethodVS               ValueSet    PatientResource/ValueSets/CQDG_ValueSet_EthnicityCollectionMethodVS.fsh           1 - 6
+ValueSet-ethnicity-vs.json                                      EthnicityVS                               ValueSet    PatientResource/ValueSets/CQDG_ValueSet_EthnicityVS.fsh                           1 - 6
 ValueSet-experimental-strategy-vs.json                          ExperimentalStrategyVS                    ValueSet    TaskResource/ValueSet/CQDG_ValueSet_ExperimentalStrategyVS.fsh                    1 - 6
 ValueSet-family-type-vs.json                                    FamilyTypeVS                              ValueSet    GroupResource/ValueSets/CQDG_ValueSet_FamilyType.fsh                              1 - 6
 ValueSet-file-format.json                                       FileFormat                                ValueSet    DocumentReferenceResource/ValueSets/CQDG_ValueSet_FileFormatVS.fsh                1 - 6
@@ -118,7 +121,6 @@ ValueSet-ncit-special-codes-vs.json                             CancerBiospecime
 ValueSet-phenotype-vs.json                                      PhenotypeVS                               ValueSet    ObservationResource/ValueSets/CQDG_ValueSet_PhenotypeVS.fsh                       1 - 6
 ValueSet-population-vs.json                                     PopulationVS                              ValueSet    ResearchStudyResource/ValueSets/CQDG_ValueSet_PopulationVS.fsh                    1 - 6
 ValueSet-profiling-resolution-vs.json                           ProfilingResolutionVS                     ValueSet    TaskResource/ValueSet/CQDG_ValueSet_ProfilingResolution.fsh                       1 - 6
-ValueSet-qc-ethnicity-vs.json                                   QCEthnicityVS                             ValueSet    PatientResource/ValueSets/CQDG_ValueSet_EthnicityVS.fsh                           1 - 6
 ValueSet-qc-gender-vs.json                                      GenderVS                                  ValueSet    PatientResource/ValueSets/CQDG_ValueSet_GenderVS.fsh                              1 - 6
 ValueSet-race-collection-method-vs.json                         RaceCollectionMethodVS                    ValueSet    PatientResource/ValueSets/CQDG_ValueSet_RaceCollectionMethodVS.fsh                1 - 6
 ValueSet-race-vs.json                                           RaceVS                                    ValueSet    PatientResource/ValueSets/CQDG_ValueSet_RaceVS.fsh                                1 - 6

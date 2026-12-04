@@ -81,18 +81,10 @@
           {
             "code": "Extension",
             "profile": [
-              "https://fhir.cqdg.ca/StructureDefinition/QCEthnicity"
+              "https://fhir.cqdg.ca/StructureDefinition/Ethnicity"
             ]
           }
         ]
-      },
-      {
-        "id": "Patient.extension:ethnicity.value[x]",
-        "path": "Patient.extension.value[x]",
-        "binding": {
-          "strength": "required",
-          "valueSet": "https://fhir.cqdg.ca/ValueSet/qc-ethnicity-vs"
-        }
       },
       {
         "id": "Patient.extension:gender",

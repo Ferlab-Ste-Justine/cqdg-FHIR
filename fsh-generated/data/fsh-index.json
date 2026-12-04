@@ -112,6 +112,22 @@
     "endLine": 78
   },
   {
+    "outputFile": "CodeSystem-ethnicity-collection-method.json",
+    "fshName": "EthnicityCollectionMethod",
+    "fshType": "CodeSystem",
+    "fshFile": "PatientResource/CodeSystems/CQDG_CodeSystem_EthnicityCollectionMethod.fsh",
+    "startLine": 1,
+    "endLine": 22
+  },
+  {
+    "outputFile": "CodeSystem-ethnicity.json",
+    "fshName": "EthnicityCodeSystem",
+    "fshType": "CodeSystem",
+    "fshFile": "PatientResource/CodeSystems/CQDG_CodeSystem_Ethnicity.fsh",
+    "startLine": 1,
+    "endLine": 52
+  },
+  {
     "outputFile": "CodeSystem-experimental-strategy.json",
     "fshName": "ExperimentalStrategy",
     "fshType": "CodeSystem",
@@ -158,14 +174,6 @@
     "fshFile": "TaskResource/CodeSystems/CQDG_CodeSystem_ProfilingResolution.fsh",
     "startLine": 1,
     "endLine": 32
-  },
-  {
-    "outputFile": "CodeSystem-qc-ethnicity.json",
-    "fshName": "QCEthnicityCodeSystem",
-    "fshType": "CodeSystem",
-    "fshFile": "PatientResource/CodeSystems/CQDG_CodeSystem_Ethnicity.fsh",
-    "startLine": 1,
-    "endLine": 52
   },
   {
     "outputFile": "CodeSystem-qc-gender.json",
@@ -365,7 +373,7 @@
     "fshType": "Instance",
     "fshFile": "PatientResource/CQDG_Profile_Patient_Example.fsh",
     "startLine": 1,
-    "endLine": 36
+    "endLine": 40
   },
   {
     "outputFile": "ResearchStudy-ResearchStudyExample.json",
@@ -496,6 +504,14 @@
     "endLine": 7
   },
   {
+    "outputFile": "StructureDefinition-Ethnicity.json",
+    "fshName": "Ethnicity",
+    "fshType": "Extension",
+    "fshFile": "PatientResource/Extensions/CQDG_Extension_Ethnicity.fsh",
+    "startLine": 1,
+    "endLine": 8
+  },
+  {
     "outputFile": "StructureDefinition-FileMd5SumExtension.json",
     "fshName": "FileMd5SumExtension",
     "fshType": "Extension",
@@ -518,14 +534,6 @@
     "fshFile": "PatientResource/Extensions/CQDG_Extension_Gender.fsh",
     "startLine": 1,
     "endLine": 8
-  },
-  {
-    "outputFile": "StructureDefinition-QCEthnicity.json",
-    "fshName": "QCEthnicity",
-    "fshType": "Extension",
-    "fshFile": "PatientResource/Extensions/CQDG_Extension_QCEthnicity.fsh",
-    "startLine": 1,
-    "endLine": 5
   },
   {
     "outputFile": "StructureDefinition-Race.json",
@@ -637,7 +645,7 @@
     "fshType": "Profile",
     "fshFile": "PatientResource/CQDG_Profile_Patient.fsh",
     "startLine": 1,
-    "endLine": 33
+    "endLine": 34
   },
   {
     "outputFile": "StructureDefinition-cqdg-program.json",
@@ -880,6 +888,22 @@
     "endLine": 7
   },
   {
+    "outputFile": "ValueSet-ethnicity-collection-method-vs.json",
+    "fshName": "EthnicityCollectionMethodVS",
+    "fshType": "ValueSet",
+    "fshFile": "PatientResource/ValueSets/CQDG_ValueSet_EthnicityCollectionMethodVS.fsh",
+    "startLine": 1,
+    "endLine": 6
+  },
+  {
+    "outputFile": "ValueSet-ethnicity-vs.json",
+    "fshName": "EthnicityVS",
+    "fshType": "ValueSet",
+    "fshFile": "PatientResource/ValueSets/CQDG_ValueSet_EthnicityVS.fsh",
+    "startLine": 1,
+    "endLine": 6
+  },
+  {
     "outputFile": "ValueSet-experimental-strategy-vs.json",
     "fshName": "ExperimentalStrategyVS",
     "fshType": "ValueSet",
@@ -948,14 +972,6 @@
     "fshName": "ProfilingResolutionVS",
     "fshType": "ValueSet",
     "fshFile": "TaskResource/ValueSet/CQDG_ValueSet_ProfilingResolution.fsh",
-    "startLine": 1,
-    "endLine": 6
-  },
-  {
-    "outputFile": "ValueSet-qc-ethnicity-vs.json",
-    "fshName": "QCEthnicityVS",
-    "fshType": "ValueSet",
-    "fshFile": "PatientResource/ValueSets/CQDG_ValueSet_EthnicityVS.fsh",
     "startLine": 1,
     "endLine": 6
   },

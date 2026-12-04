@@ -17,7 +17,11 @@ Usage: #example
 
 * extension[ageOfDeath].valueCodeableConcept = $HPO#"HP:0003584"
 
-* extension[ethnicity].valueCodeableConcept = $QCETH#"Arab"
+* extension[ethnicity].extension[ethnicity][0].valueCodeableConcept = ethnicity#"French Canadian" "French Canadian"
+* extension[ethnicity].extension[ethnicity][1].valueCodeableConcept = ethnicity#"Another Ethnic or Cultural Origin" "Another Ethnic or Cultural Origin"
+* extension[ethnicity].extension[ethnicityAnotherCategory][0].valueString = "Lebanese"
+* extension[ethnicity].extension[ethnicityAnotherCategory][1].valueString = "Italian"
+* extension[ethnicity].extension[ethnicityCollectionMethod].valueCodeableConcept = ethnicity-collection-method#"Self-identified" "Self-identified"
 
 * extension[gender].extension[gender].valueCodeableConcept = qc-gender#"Man" "Man"
 * extension[gender].extension[genderAnotherCategory].valueString = "Non-binary, self-described"

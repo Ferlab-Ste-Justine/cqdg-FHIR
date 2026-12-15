@@ -4,11 +4,14 @@ set -euo pipefail
 
 mkdir -p scripts
 PUBLISHER_VERSION=3.0.9
+SUSHI_VERSION=3.21.1
+JEKYLL_VERSION=4.4.1
+
 wget "https://github.com/HL7/fhir-ig-publisher/releases/download/${PUBLISHER_VERSION}/publisher.jar" -O scripts/publisher.jar
 chmod u+x scripts/publisher.jar
-sudo gem install jekyll
+sudo gem install jekyll -v "${JEKYLL_VERSION}"
 
-npm install -g fsh-sushi
+npm install -g "fsh-sushi@${SUSHI_VERSION}"
 
 echo "Generating IG"
 java -jar ./scripts/publisher.jar -ig .

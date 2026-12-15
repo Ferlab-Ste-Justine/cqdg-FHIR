@@ -4,10 +4,14 @@ set -euo pipefail
 
 mkdir -p scripts
 PUBLISHER_VERSION=3.0.9
+# SHA-256 of publisher.jar for PUBLISHER_VERSION; update both together.
+# Matches the "digest" shown for the asset on the GitHub release page.
+PUBLISHER_SHA256=4f111b071ae3045c041b01f2da0444df80d7784285c3848584db5acf04e7abb0
 SUSHI_VERSION=3.21.1
 JEKYLL_VERSION=4.4.1
 
 wget "https://github.com/HL7/fhir-ig-publisher/releases/download/${PUBLISHER_VERSION}/publisher.jar" -O scripts/publisher.jar
+echo "${PUBLISHER_SHA256}  scripts/publisher.jar" | sha256sum --check --strict -
 chmod u+x scripts/publisher.jar
 sudo gem install jekyll -v "${JEKYLL_VERSION}"
 

@@ -3,7 +3,8 @@ set -euo pipefail
 
 
 mkdir -p scripts
-wget https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -O scripts/publisher.jar
+PUBLISHER_VERSION=3.0.9
+wget "https://github.com/HL7/fhir-ig-publisher/releases/download/${PUBLISHER_VERSION}/publisher.jar" -O scripts/publisher.jar
 chmod u+x scripts/publisher.jar
 sudo gem install jekyll
 

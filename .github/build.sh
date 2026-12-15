@@ -34,9 +34,9 @@ sudo mv docs/*.pack ignored
 git add docs
 git config --global user.email "no-mail"
 git config --global user.name "ig-deploy-bot"
-git commit -m "Deploy the implementation guide."
-if [ $? -ne 0 ]; then
+if git diff --cached --quiet; then
     echo "nothing to commit"
     exit 0
 fi
+git commit -m "Deploy the implementation guide."
 git push --set-upstream origin gh-pages

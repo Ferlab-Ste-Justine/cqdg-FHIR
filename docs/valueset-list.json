@@ -119,6 +119,24 @@
     "systems" : ["https://fhir.cqdg.ca/CodeSystem/disease-status"]
   },
   {
+    "url" : "https://fhir.cqdg.ca/ValueSet/ethnicity-collection-method-vs",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "EthnicityCollectionMethodVS",
+    "title" : "Ferlab.bio ValueSet/ethnicity-collection-method",
+    "description" : "Ethnicity Collection Method ValueSet",
+    "systems" : ["https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method"]
+  },
+  {
+    "url" : "https://fhir.cqdg.ca/ValueSet/ethnicity-vs",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "EthnicityVS",
+    "title" : "Ferlab.bio ValueSet/ethnicity",
+    "description" : "Ethnicity ValueSet",
+    "systems" : ["https://fhir.cqdg.ca/CodeSystem/ethnicity"]
+  },
+  {
     "url" : "https://fhir.cqdg.ca/ValueSet/experimental-strategy-vs",
     "version" : "0.1.0",
     "status" : "active",
@@ -198,15 +216,6 @@
     "title" : "Profiling Resolution",
     "description" : "Profiling Resolution ValueSet",
     "systems" : ["https://fhir.cqdg.ca/CodeSystem/profiling-resolution"]
-  },
-  {
-    "url" : "https://fhir.cqdg.ca/ValueSet/qc-ethnicity-vs",
-    "version" : "0.1.0",
-    "status" : "active",
-    "name" : "QCEthnicityVS",
-    "title" : "Ferlab.bio ValueSet/qa-ethnicity",
-    "description" : "QCEthnicity ValueSet",
-    "systems" : ["https://fhir.cqdg.ca/CodeSystem/qc-ethnicity"]
   },
   {
     "url" : "https://fhir.cqdg.ca/ValueSet/qc-gender-vs",

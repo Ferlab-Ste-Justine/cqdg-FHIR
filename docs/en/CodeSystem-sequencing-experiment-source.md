@@ -1,0 +1,144 @@
+# Ferlab.bio CodeSystem/sequencing-experiment-source - v0.1.0
+
+## CodeSystem: Ferlab.bio CodeSystem/sequencing-experiment-source 
+
+This Code system is referenced in the definition of the following value sets:
+
+* [Sequencing Experiment Source](ValueSet-sequencing-experiment-source-vs.md)
+
+-------
+
+ [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "CodeSystem",
+  "id" : "sequencing-experiment-source",
+  "url" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+  "version" : "0.1.0",
+  "name" : "SequencingExperimentSource",
+  "title" : "Ferlab.bio CodeSystem/sequencing-experiment-source",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "Experimental category of the experiment (Genomics, Transcriptomics, Epigenomics, Proteomics, Multi-omic, Clinical).",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 8,
+  "property" : [{
+    "code" : "deprecated",
+    "uri" : "http://hl7.org/fhir/concept-properties#deprecated",
+    "description" : "The date at which a concept was deprecated. Concepts that are deprecated but not inactive can still be used, but their use is discouraged.",
+    "type" : "dateTime"
+  }],
+  "concept" : [{
+    "code" : "GEN",
+    "display" : "Genomics",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "GEN"
+      },
+      "value" : "Genomics"
+    }]
+  },
+  {
+    "code" : "TS",
+    "display" : "Transcriptomics",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "TS"
+      },
+      "value" : "Transcriptomics"
+    }]
+  },
+  {
+    "code" : "EPI",
+    "display" : "Epigenomics",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "EPI"
+      },
+      "value" : "Epigenomics"
+    }]
+  },
+  {
+    "code" : "PRO",
+    "display" : "Proteomics",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "PRO"
+      },
+      "value" : "Proteomics"
+    }]
+  },
+  {
+    "code" : "MUL",
+    "display" : "Multi-omic",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "MUL"
+      },
+      "value" : "Multi-omic"
+    }]
+  },
+  {
+    "code" : "CLI",
+    "display" : "Clinical",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "CLI"
+      },
+      "value" : "Clinical"
+    }]
+  },
+  {
+    "code" : "TSC",
+    "display" : "Transcriptomic Single Cell",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "TSC"
+      },
+      "value" : "Transcriptomic Single Cell"
+    }],
+    "property" : [{
+      "code" : "deprecated",
+      "valueDateTime" : "2026-07-27"
+    }]
+  },
+  {
+    "code" : "GSC",
+    "display" : "Genomic Single Cell",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source",
+        "code" : "GSC"
+      },
+      "value" : "Genomic Single Cell"
+    }],
+    "property" : [{
+      "code" : "deprecated",
+      "valueDateTime" : "2026-07-27"
+    }]
+  }]
+}
+
+```

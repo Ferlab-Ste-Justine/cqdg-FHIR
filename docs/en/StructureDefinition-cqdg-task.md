@@ -1,0 +1,122 @@
+# Ferlab.bio Profile/cqdg-task - v0.1.0
+
+## Resource Profile: Ferlab.bio Profile/cqdg-task 
+
+**Usages:**
+
+* This Profile is not used by any profiles in this Specification
+
+You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/fhir.cqdg|current/StructureDefinition/StructureDefinition-cqdg-task.json)
+
+### Formal Views of Profile Content
+
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+
+ 
+
+Other representations of profile: [CSV](../StructureDefinition-cqdg-task.csv), [Excel](../StructureDefinition-cqdg-task.xlsx), [Schematron](../StructureDefinition-cqdg-task.sch) 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "StructureDefinition",
+  "id" : "cqdg-task",
+  "url" : "https://fhir.cqdg.ca/StructureDefinition/cqdg-task",
+  "version" : "0.1.0",
+  "name" : "CQDGTask",
+  "title" : "Ferlab.bio Profile/cqdg-task",
+  "status" : "active",
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "CQDG Task",
+  "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "rim",
+    "uri" : "http://hl7.org/v3",
+    "name" : "RIM Mapping"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  }],
+  "kind" : "resource",
+  "abstract" : false,
+  "type" : "Task",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/Task",
+  "derivation" : "constraint",
+  "differential" : {
+    "element" : [{
+      "id" : "Task",
+      "path" : "Task"
+    },
+    {
+      "id" : "Task.extension",
+      "path" : "Task.extension",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "value",
+          "path" : "url"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      },
+      "min" : 3
+    },
+    {
+      "id" : "Task.extension:workflowExtension",
+      "path" : "Task.extension",
+      "sliceName" : "workflowExtension",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://fhir.cqdg.ca/StructureDefinition/workflowExtension"]
+      }]
+    },
+    {
+      "id" : "Task.extension:sequencingExperimentExtension",
+      "path" : "Task.extension",
+      "sliceName" : "sequencingExperimentExtension",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://fhir.cqdg.ca/StructureDefinition/sequencingExperimentExtension"]
+      }]
+    },
+    {
+      "id" : "Task.extension:sampleExtension",
+      "path" : "Task.extension",
+      "sliceName" : "sampleExtension",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["https://fhir.cqdg.ca/StructureDefinition/sampleExtension"]
+      }]
+    }]
+  }
+}
+
+```

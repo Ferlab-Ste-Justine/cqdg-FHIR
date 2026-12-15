@@ -1,0 +1,116 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "ethnicity",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem ethnicity</b></p><a name=\"ethnicity\"> </a><a name=\"hcethnicity\"> </a><p>This case-sensitive code system <code>https://fhir.cqdg.ca/CodeSystem/ethnicity</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>French (fr)</b></td></tr><tr><td style=\"white-space:nowrap\">French Canadian<a name=\"ethnicity-FrenchCanadian\"> </a></td><td>French Canadian</td><td>Canadien français</td></tr><tr><td style=\"white-space:nowrap\">English Canadian<a name=\"ethnicity-EnglishCanadian\"> </a></td><td>English Canadian</td><td>Canadien anglais</td></tr><tr><td style=\"white-space:nowrap\">Arab<a name=\"ethnicity-Arab\"> </a></td><td>Arab</td><td>Arabe</td></tr><tr><td style=\"white-space:nowrap\">Haitian<a name=\"ethnicity-Haitian\"> </a></td><td>Haitian</td><td>Haïtien</td></tr><tr><td style=\"white-space:nowrap\">Another Ethnic or Cultural Origin<a name=\"ethnicity-AnotherEthnicorCulturalOrigin\"> </a></td><td>Another Ethnic or Cultural Origin</td><td>Autre origine ethnique ou culturelle</td></tr><tr><td style=\"white-space:nowrap\">Do not know<a name=\"ethnicity-Donotknow\"> </a></td><td>Do not know</td><td>Ne sais pas</td></tr><tr><td style=\"white-space:nowrap\">Prefer not to answer<a name=\"ethnicity-Prefernottoanswer\"> </a></td><td>Prefer not to Answer</td><td>Préfère ne pas répondre</td></tr><tr><td style=\"white-space:nowrap\">Missing - Unknown<a name=\"ethnicity-Missing-Unknown\"> </a></td><td>Missing - Unknown</td><td>Manquant - Inconnu</td></tr><tr><td style=\"white-space:nowrap\">Missing - Not collected<a name=\"ethnicity-Missing-Notcollected\"> </a></td><td>Missing - Not Collected</td><td>Manquant - Non recueilli</td></tr><tr><td style=\"white-space:nowrap\">Missing - Not provided<a name=\"ethnicity-Missing-Notprovided\"> </a></td><td>Missing - Not Provided</td><td>Manquant - Non fourni</td></tr><tr><td style=\"white-space:nowrap\">Missing - Restricted access<a name=\"ethnicity-Missing-Restrictedaccess\"> </a></td><td>Missing - Restricted Access</td><td>Manquant - Accès restreint</td></tr></table></div>"
+  },
+  "url" : "https://fhir.cqdg.ca/CodeSystem/ethnicity",
+  "version" : "0.1.0",
+  "name" : "EthnicityCodeSystem",
+  "title" : "Ferlab.bio CodeSystem/ethnicity",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "This code system defines standardized categories for documenting a participant's ethnic or cultural origin within clinical and research datasets.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 11,
+  "concept" : [{
+    "code" : "French Canadian",
+    "display" : "French Canadian",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Canadien français"
+    }]
+  },
+  {
+    "code" : "English Canadian",
+    "display" : "English Canadian",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Canadien anglais"
+    }]
+  },
+  {
+    "code" : "Arab",
+    "display" : "Arab",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Arabe"
+    }]
+  },
+  {
+    "code" : "Haitian",
+    "display" : "Haitian",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Haïtien"
+    }]
+  },
+  {
+    "code" : "Another Ethnic or Cultural Origin",
+    "display" : "Another Ethnic or Cultural Origin",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Autre origine ethnique ou culturelle"
+    }]
+  },
+  {
+    "code" : "Do not know",
+    "display" : "Do not know",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Ne sais pas"
+    }]
+  },
+  {
+    "code" : "Prefer not to answer",
+    "display" : "Prefer not to Answer",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Préfère ne pas répondre"
+    }]
+  },
+  {
+    "code" : "Missing - Unknown",
+    "display" : "Missing - Unknown",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Manquant - Inconnu"
+    }]
+  },
+  {
+    "code" : "Missing - Not collected",
+    "display" : "Missing - Not Collected",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Manquant - Non recueilli"
+    }]
+  },
+  {
+    "code" : "Missing - Not provided",
+    "display" : "Missing - Not Provided",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Manquant - Non fourni"
+    }]
+  },
+  {
+    "code" : "Missing - Restricted access",
+    "display" : "Missing - Restricted Access",
+    "designation" : [{
+      "language" : "fr",
+      "value" : "Manquant - Accès restreint"
+    }]
+  }]
+}

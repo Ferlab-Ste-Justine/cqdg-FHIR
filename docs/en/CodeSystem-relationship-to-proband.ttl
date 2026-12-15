@@ -1,0 +1,201 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.cqdg.ca/CodeSystem/relationship-to-proband> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "relationship-to-proband"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem relationship-to-proband</b></p><a name=\"relationship-to-proband\"> </a><a name=\"hcrelationship-to-proband\"> </a><p>This case-sensitive code system <code>https://fhir.cqdg.ca/CodeSystem/relationship-to-proband</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style=\"white-space:nowrap\">Proband<a name=\"relationship-to-proband-Proband\"> </a></td><td>Proband</td></tr><tr><td style=\"white-space:nowrap\">Mother<a name=\"relationship-to-proband-Mother\"> </a></td><td>Mother</td></tr><tr><td style=\"white-space:nowrap\">Father<a name=\"relationship-to-proband-Father\"> </a></td><td>Father</td></tr><tr><td style=\"white-space:nowrap\">Brother<a name=\"relationship-to-proband-Brother\"> </a></td><td>Brother</td></tr><tr><td style=\"white-space:nowrap\">Sister<a name=\"relationship-to-proband-Sister\"> </a></td><td>Sister</td></tr><tr><td style=\"white-space:nowrap\">Half-brother<a name=\"relationship-to-proband-Half-brother\"> </a></td><td>Half-brother</td></tr><tr><td style=\"white-space:nowrap\">Half-sister<a name=\"relationship-to-proband-Half-sister\"> </a></td><td>Half-sister</td></tr><tr><td style=\"white-space:nowrap\">Identical-twin<a name=\"relationship-to-proband-Identical-twin\"> </a></td><td>Identical twin</td></tr><tr><td style=\"white-space:nowrap\">Fraternal-twin-brother<a name=\"relationship-to-proband-Fraternal-twin-brother\"> </a></td><td>Fraternal twin brother</td></tr><tr><td style=\"white-space:nowrap\">Fraternal-twin-sister<a name=\"relationship-to-proband-Fraternal-twin-sister\"> </a></td><td>Fraternal twin sister</td></tr><tr><td style=\"white-space:nowrap\">Son<a name=\"relationship-to-proband-Son\"> </a></td><td>Son</td></tr><tr><td style=\"white-space:nowrap\">Daughter<a name=\"relationship-to-proband-Daughter\"> </a></td><td>Daughter</td></tr><tr><td style=\"white-space:nowrap\">Other<a name=\"relationship-to-proband-Other\"> </a></td><td>Other</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "RelationshipToProbandCodeSystem"] ;
+  fhir:CodeSystem.title [ fhir:value "Ferlab.bio CodeSystem/relationship-to-proband"] ;
+  fhir:CodeSystem.status [ fhir:value "active"] ;
+  fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-15T20:25:17+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Ferlab.bio"] ;
+  fhir:CodeSystem.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Ferlab.bio" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://example.org/example-publisher" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "relationship to proband codes"] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "13"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Proband" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Proband" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Proband" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Proband" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Mother" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mother" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Mother" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Mother" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Father" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Father" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Father" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Father" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Brother" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Brother" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Brother" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Brother" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Sister" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Sister" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Sister" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Sister" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Half-brother" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Half-brother" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Half-brother" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Half-brother" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Half-sister" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Half-sister" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Half-sister" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Half-sister" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Identical-twin" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Identical twin" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Identical-twin" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Identical twin" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Fraternal-twin-brother" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fraternal twin brother" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Fraternal-twin-brother" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Fraternal twin brother" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Fraternal-twin-sister" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Fraternal twin sister" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Fraternal-twin-sister" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Fraternal twin sister" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Son" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Son" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Son" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Son" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Daughter" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Daughter" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Daughter" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Daughter" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Other" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ] ;
+     fhir:CodeSystem.concept.designation [
+       fhir:index -1 ;
+       fhir:CodeSystem.concept.designation.use [
+         fhir:Coding.system [ fhir:value "https://fhir.cqdg.ca/CodeSystem/relationship-to-proband" ] ;
+         fhir:Coding.code [ fhir:value "Other" ]
+       ] ;
+       fhir:CodeSystem.concept.designation.value [ fhir:value "Other" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir.cqdg.ca/CodeSystem/relationship-to-proband.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

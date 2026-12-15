@@ -12,18 +12,6 @@
     "ValueSet-access-limitation-vs.html" : "Ferlab.bio ValueSet/access-limitation"
   },
   {
-    "url" : "http://purl.obolibrary.org/obo/mondo.owl",
-    "version" : "1.0.0",
-    "status" : "active",
-    "name" : "MONDO",
-    "title" : "Mondo Disease Ontology",
-    "description" : "The Mondo Disease Ontology is a semi-automatically constructed ontology that merges in multiple disease resources to yield a coherent merged ontology that contains cross-species disease terminology.\r\n\r\nNumerous sources for disease definitions and data models currently exist, which include HPO, OMIM, SNOMED CT, ICD, PhenoDB, MedDRA, MedGen, ORDO, DO, GARD, etc; however, these sources partially overlap and sometimes conflict, making it difficult to know definitively how they relate to each other. This has resulted in a proliferation of mappings between disease entries in different resources; however mappings are problematic: collectively, they are expensive to create and maintain. Most importantly, the mappings lack completeness, accuracy, and precision; as a result, mapping calls are often inconsistent between resources. The UMLS provides intermediate concepts through which other resources can be mapped, but these mappings suffer from the same challenges: they are not guaranteed to be one-to-one, especially in areas with evolving disease concepts such as rare disease.\r\n\r\nIn order to address the lack of a unified disease terminology that provides precise equivalences between disease concepts, we created Mondo, which provides a logic-based structure for unifying multiple disease resources.\r\n\r\nMondo’s development is coordinated with the Human Phenotype Ontology (HPO), which describes the individual phenotypic features that constitute a disease. Like the HPO, Mondo provides a hierarchical structure which can be used for classification or “rolling up” diseases to higher level groupings. It provides mappings to other disease resources, but in contrast to other mappings between ontologies, we precisely annotate each mapping using strict semantics, so that we know when two disease names or identifiers are equivalent or one-to-one, in contrast to simply being closely related.\r\n\r\nFor more information, see [https://mondo.monarchinitiative.org/](https://mondo.monarchinitiative.org/)",
-    "oids" : ["2.16.840.1.113883.3.9216"],
-    "uses" : {
-    },
-    "ValueSet-cqdg-diagnosis-vs.html" : "Ferlab.bio ValueSet/diagnosis"
-  },
-  {
     "url" : "https://fhir.cqdg.ca/CodeSystem/bioinfo-analysis-code",
     "version" : "0.1.0",
     "status" : "active",
@@ -145,6 +133,28 @@
     "ValueSet-file-format.html" : "Ferlab.bio ValueSet/file-format"
   },
   {
+    "url" : "https://fhir.cqdg.ca/CodeSystem/ethnicity",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "EthnicityCodeSystem",
+    "title" : "Ferlab.bio CodeSystem/ethnicity",
+    "description" : "This code system defines standardized categories for documenting a participant's ethnic or cultural origin within clinical and research datasets.",
+    "uses" : {
+    },
+    "ValueSet-ethnicity-vs.html" : "Ferlab.bio ValueSet/ethnicity"
+  },
+  {
+    "url" : "https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "EthnicityCollectionMethod",
+    "title" : "Ferlab.bio CodeSystem/ethnicity-collection-method",
+    "description" : "This code system defines standardized methods for collecting or recording a participant's ethnicity information in clinical and research settings.",
+    "uses" : {
+    },
+    "ValueSet-ethnicity-collection-method-vs.html" : "Ferlab.bio ValueSet/ethnicity-collection-method"
+  },
+  {
     "url" : "https://fhir.cqdg.ca/CodeSystem/experimental-strategy",
     "version" : "0.1.0",
     "status" : "active",
@@ -220,17 +230,6 @@
     "uses" : {
     },
     "ValueSet-profiling-resolution-vs.html" : "Profiling Resolution"
-  },
-  {
-    "url" : "https://fhir.cqdg.ca/CodeSystem/qc-ethnicity",
-    "version" : "0.1.0",
-    "status" : "active",
-    "name" : "QCEthnicityCodeSystem",
-    "title" : "Ferlab.bio CodeSystem/qc-ethnicity",
-    "description" : "Classification of people living in Quebec in a named category of humans sharing a common history, geographic origin or nationality. The ethnic codes used to represent these concepts are based on a list provided by the genomic sequencing center",
-    "uses" : {
-    },
-    "ValueSet-qc-ethnicity-vs.html" : "Ferlab.bio ValueSet/qa-ethnicity"
   },
   {
     "url" : "https://fhir.cqdg.ca/CodeSystem/race",

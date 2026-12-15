@@ -1,0 +1,198 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.cqdg.ca/List/ExampleCQDGProgramGroup> a fhir:List ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ExampleCQDGProgramGroup"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-program" ;
+       fhir:index -1 ;
+       fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-program>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: List ExampleCQDGProgramGroup</b></p><a name=\"ExampleCQDGProgramGroup\"> </a><a name=\"hcExampleCQDGProgramGroup\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-cqdg-program.html\">Ferlab.bio StructureDefinition/cqdg-program</a></p></div><h2>Example Research Program</h2><table class=\"clstu\"><tr><td>Mode: Working List </td><td>Status: Current </td></tr></table><table class=\"grid\"><tr style=\"backgound-color: #eeeeee\"><td><b>Items</b></td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "descriptionEN" ] ;
+       fhir:Extension.valueString [ fhir:value "Example program in English" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "descriptionFR" ] ;
+       fhir:Extension.valueString [ fhir:value "Exemple de programme en français" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "website" ] ;
+         fhir:Extension.valueUrl [ fhir:value "https://example.org" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "citationStatement" ] ;
+         fhir:Extension.valueString [ fhir:value "citation statement for the program" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "logo" ] ;
+         fhir:Extension.valueUrl [ fhir:value "https://example.org/logo.jpg" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-related-artifact" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "name" ] ;
+         fhir:Extension.valueString [ fhir:value "Dr. Jane Doe" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "contactInstitution" ] ;
+         fhir:Extension.valueString [ fhir:value "Genomics Institute" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "telecom" ] ;
+         fhir:Extension.valueContactPoint [
+           fhir:ContactPoint.system [ fhir:value "email" ] ;
+           fhir:ContactPoint.value [ fhir:value "jane.doe@example.org" ] ;
+           fhir:ContactPoint.use [ fhir:value "work" ]
+         ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "telecom" ] ;
+         fhir:Extension.valueContactPoint [
+           fhir:ContactPoint.system [ fhir:value "phone" ] ;
+           fhir:ContactPoint.value [ fhir:value "+1-555-123-4567" ] ;
+           fhir:ContactPoint.use [ fhir:value "mobile" ]
+         ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "ProgramRoleEN" ] ;
+         fhir:Extension.valueString [ fhir:value "Program Role in English" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "ProgramRoleFR" ] ;
+         fhir:Extension.valueString [ fhir:value "Program Role en Français" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Element.extension [
+           fhir:index -1 ;
+           fhir:Extension.url [ fhir:value "contactPicture" ] ;
+           fhir:Extension.valueUrl [ fhir:value "https://example.org/contact-picture.jpg" ]
+         ], [
+           fhir:index -1 ;
+           fhir:Extension.url [ fhir:value "website" ] ;
+           fhir:Extension.valueUrl [ fhir:value "https://example.org/contact-website" ]
+         ] ;
+         fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-related-artifact" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "rank" ] ;
+         fhir:Extension.valueInteger [ fhir:value "1"^^xsd:integer ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-contact" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "name" ] ;
+         fhir:Extension.valueString [ fhir:value "Dr. Jane Doe2" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "contactInstitution" ] ;
+         fhir:Extension.valueString [ fhir:value "Genomics Institute2" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "telecom" ] ;
+         fhir:Extension.valueContactPoint [
+           fhir:ContactPoint.system [ fhir:value "email" ] ;
+           fhir:ContactPoint.value [ fhir:value "jane.doe@example2.org" ] ;
+           fhir:ContactPoint.use [ fhir:value "work" ]
+         ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "telecom" ] ;
+         fhir:Extension.valueContactPoint [
+           fhir:ContactPoint.system [ fhir:value "phone" ] ;
+           fhir:ContactPoint.value [ fhir:value "+1-555-123-4568" ] ;
+           fhir:ContactPoint.use [ fhir:value "mobile" ]
+         ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "ProgramRoleEN" ] ;
+         fhir:Extension.valueString [ fhir:value "Program Role in English2" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "ProgramRoleFR" ] ;
+         fhir:Extension.valueString [ fhir:value "Program Role en Français2" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Element.extension [
+           fhir:index -1 ;
+           fhir:Extension.url [ fhir:value "contactPicture" ] ;
+           fhir:Extension.valueUrl [ fhir:value "https://example.org/contact-picture2.jpg" ]
+         ], [
+           fhir:index -1 ;
+           fhir:Extension.url [ fhir:value "website" ] ;
+           fhir:Extension.valueUrl [ fhir:value "https://example.org/contact-website2" ]
+         ] ;
+         fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-related-artifact" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "rank" ] ;
+         fhir:Extension.valueInteger [ fhir:value "2"^^xsd:integer ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-contact" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "name" ] ;
+         fhir:Extension.valueString [ fhir:value "Name of Partner" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "rank" ] ;
+         fhir:Extension.valueInteger [ fhir:value "1"^^xsd:integer ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "logo" ] ;
+         fhir:Extension.valueUrl [ fhir:value "/partners_logos/FRQS.svg" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-partner" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "name" ] ;
+         fhir:Extension.valueString [ fhir:value "Name of Partner2" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "rank" ] ;
+         fhir:Extension.valueInteger [ fhir:value "2"^^xsd:integer ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "logo" ] ;
+         fhir:Extension.valueUrl [ fhir:value "/partners_logos/FRQS2.svg" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program-partner" ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://fhir.cqdg.ca/StructureDefinition/research-program" ]
+  ] ;
+  fhir:List.status [ fhir:value "current"] ;
+  fhir:List.mode [ fhir:value "working"] ;
+  fhir:List.title [ fhir:value "Example Research Program"] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir.cqdg.ca/List/ExampleCQDGProgramGroup.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

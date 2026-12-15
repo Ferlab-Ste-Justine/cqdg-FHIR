@@ -1,0 +1,76 @@
+# Ferlab.bio CodeSystem/tumor-normal-designation - v0.1.0
+
+## CodeSystem: Ferlab.bio CodeSystem/tumor-normal-designation 
+
+This Code system is referenced in the definition of the following value sets:
+
+* [Ferlab.bio ValueSet/age-at-onset](ValueSet-age-at-onset-vs.md)
+* [Ferlab.bio ValueSet/tumor-normal-designation](ValueSet-tumor-normal-designation-vs.md)
+
+-------
+
+ [Description of the above table(s)](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "CodeSystem",
+  "id" : "tumor-normal-designation",
+  "url" : "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation",
+  "version" : "0.1.0",
+  "name" : "TumorNormalDesignationCodeSystem",
+  "title" : "Ferlab.bio CodeSystem/tumor-normal-designation",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "Tumor normal designation",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "Normal",
+    "display" : "Normal",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation",
+        "code" : "Normal"
+      },
+      "value" : "Normal"
+    }]
+  },
+  {
+    "code" : "Tumor",
+    "display" : "Tumor",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation",
+        "code" : "Tumor"
+      },
+      "value" : "Tumor"
+    }]
+  },
+  {
+    "code" : "Not-applicable",
+    "display" : "Not applicable",
+    "designation" : [{
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation",
+        "code" : "Not-applicable"
+      },
+      "value" : "Not applicable"
+    }]
+  }]
+}
+
+```

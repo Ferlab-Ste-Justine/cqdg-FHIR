@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="ethnicity-collection-method"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem ethnicity-collection-method</b></p><a name="ethnicity-collection-method"> </a><a name="hcethnicity-collection-method"> </a><p>This case-sensitive code system <code>https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td></tr><tr><td style="white-space:nowrap">Socially assigned<a name="ethnicity-collection-method-Sociallyassigned"> </a></td><td>Socially Assigned</td></tr><tr><td style="white-space:nowrap">Missing - Restricted access<a name="ethnicity-collection-method-Missing-Restrictedaccess"> </a></td><td>Missing - Restricted Access</td></tr><tr><td style="white-space:nowrap">Missing - Not provided<a name="ethnicity-collection-method-Missing-Notprovided"> </a></td><td>Missing - Not Provided</td></tr><tr><td style="white-space:nowrap">Missing - Not collected<a name="ethnicity-collection-method-Missing-Notcollected"> </a></td><td>Missing - Not Collected</td></tr><tr><td style="white-space:nowrap">Missing - Unknown<a name="ethnicity-collection-method-Missing-Unknown"> </a></td><td>Missing - Unknown</td></tr><tr><td style="white-space:nowrap">Derived<a name="ethnicity-collection-method-Derived"> </a></td><td>Derived</td></tr><tr><td style="white-space:nowrap">Self-identified<a name="ethnicity-collection-method-Self-identified"> </a></td><td>Self-identified</td></tr></table></div>
+  </text>
+  <url value="https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method"/>
+  <version value="0.1.0"/>
+  <name value="EthnicityCollectionMethod"/>
+  <title value="Ferlab.bio CodeSystem/ethnicity-collection-method"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-15T20:25:17+00:00"/>
+  <publisher value="Ferlab.bio"/>
+  <contact>
+    <name value="Ferlab.bio"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://example.org/example-publisher"/>
+    </telecom>
+  </contact>
+  <description value="This code system defines standardized methods for collecting or recording a participant's ethnicity information in clinical and research settings."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="7"/>
+  <concept>
+    <code value="Socially assigned"/>
+    <display value="Socially Assigned"/>
+  </concept>
+  <concept>
+    <code value="Missing - Restricted access"/>
+    <display value="Missing - Restricted Access"/>
+  </concept>
+  <concept>
+    <code value="Missing - Not provided"/>
+    <display value="Missing - Not Provided"/>
+  </concept>
+  <concept>
+    <code value="Missing - Not collected"/>
+    <display value="Missing - Not Collected"/>
+  </concept>
+  <concept>
+    <code value="Missing - Unknown"/>
+    <display value="Missing - Unknown"/>
+  </concept>
+  <concept>
+    <code value="Derived"/>
+    <display value="Derived"/>
+  </concept>
+  <concept>
+    <code value="Self-identified"/>
+    <display value="Self-identified"/>
+  </concept>
+</CodeSystem>

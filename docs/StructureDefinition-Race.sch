@@ -13,10 +13,8 @@
     <sch:title>f:Extension</sch:title>
     <sch:rule context="f:Extension">
       <sch:assert test="count(f:extension[@url = 'race']) &gt;= 1">extension with URL = 'race': minimum cardinality of 'extension' is 1</sch:assert>
-      <sch:assert test="count(f:extension[@url = 'race']) &lt;= 1">extension with URL = 'race': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'raceCollectionMethod']) &gt;= 1">extension with URL = 'raceCollectionMethod': minimum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'raceCollectionMethod']) &lt;= 1">extension with URL = 'raceCollectionMethod': maximum cardinality of 'extension' is 1</sch:assert>
-      <sch:assert test="count(f:extension[@url = 'raceAnotherCategory']) &lt;= 1">extension with URL = 'raceAnotherCategory': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:value[x]) &lt;= 0">value[x]: maximum cardinality of 'value[x]' is 0</sch:assert>
     </sch:rule>
   </sch:pattern>

@@ -10,14 +10,14 @@
   fhir:Resource.id [ fhir:value "cqdg-diagnosis-vs"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet cqdg-diagnosis-vs</b></p><a name=\"cqdg-diagnosis-vs\"> </a><a name=\"hccqdg-diagnosis-vs\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <a href=\"https://tx-nordics.fhir.org/fhir/r4\"><code>http://purl.obolibrary.org/obo/mondo.owl</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li><li>Include all codes defined in <code>http://terminology.hl7.org/CodeSystem/icd10-CA</code><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li></ul></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet cqdg-diagnosis-vs</b></p><a name=\"cqdg-diagnosis-vs\"> </a><a name=\"hccqdg-diagnosis-vs\"> </a><p>This value set includes codes based on the following rules:</p><ul><li>Include all codes defined in <code>http://purl.obolibrary.org/obo/mondo.owl</code><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li><li>Include all codes defined in <code>http://terminology.hl7.org/CodeSystem/icd10-CA</code><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "https://fhir.cqdg.ca/ValueSet/cqdg-diagnosis-vs"] ;
   fhir:ValueSet.version [ fhir:value "0.1.0"] ;
   fhir:ValueSet.name [ fhir:value "CQDGDiagnosisVS"] ;
   fhir:ValueSet.title [ fhir:value "Ferlab.bio ValueSet/diagnosis"] ;
   fhir:ValueSet.status [ fhir:value "active"] ;
-  fhir:ValueSet.date [ fhir:value "2026-08-05T14:46:26+00:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-15T20:25:17+00:00"^^xsd:dateTime] ;
   fhir:ValueSet.publisher [ fhir:value "Ferlab.bio"] ;
   fhir:ValueSet.contact [
      fhir:index 0 ;

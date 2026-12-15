@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="research-domain"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem research-domain</b></p><a name="research-domain"> </a><a name="hcresearch-domain"> </a><p>This case-insensitive code system <code>https://fhir.cqdg.ca/CodeSystem/research-domain</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">aging<a name="research-domain-aging"> </a></td><td>Aging study</td><td/></tr><tr><td style="white-space:nowrap">birth-defect<a name="research-domain-birth-defect"> </a></td><td>Birth defect study</td><td/></tr><tr><td style="white-space:nowrap">cancer<a name="research-domain-cancer"> </a></td><td>Cancer study</td><td/></tr><tr><td style="white-space:nowrap">circulatory-and-respiratory-health<a name="research-domain-circulatory-and-respiratory-health"> </a></td><td>Circulatory and Respiratory Health study</td><td/></tr><tr><td style="white-space:nowrap">general-health<a name="research-domain-general-health"> </a></td><td>General Health</td><td>General Health study</td></tr><tr><td style="white-space:nowrap">infection-and-immunity<a name="research-domain-infection-and-immunity"> </a></td><td>Infection and Immunity study</td><td/></tr><tr><td style="white-space:nowrap">musculoskeletal-health-and-arthritis<a name="research-domain-musculoskeletal-health-and-arthritis"> </a></td><td>Musculoskeletal Health and Arthritis study</td><td/></tr><tr><td style="white-space:nowrap">neurodevelopmental-conditions<a name="research-domain-neurodevelopmental-conditions"> </a></td><td>Neurodevelopmental Conditions</td><td>Neurodevelopmental Conditions study</td></tr><tr><td style="white-space:nowrap">neurosciences-mental-health-and-addiction<a name="research-domain-neurosciences-mental-health-and-addiction"> </a></td><td>Neurosciences, Mental Health and Addiction</td><td>Neurosciences, Mental Health and Addiction study</td></tr><tr><td style="white-space:nowrap">nutrition-metabolism-and-diabetes<a name="research-domain-nutrition-metabolism-and-diabetes"> </a></td><td>Nutrition, Metabolism and Diabetes</td><td>Nutrition, Metabolism and Diabetes study</td></tr><tr><td style="white-space:nowrap">population-genomics<a name="research-domain-population-genomics"> </a></td><td>Population Genomics</td><td>Population Genomics study</td></tr><tr><td style="white-space:nowrap">rare-diseases<a name="research-domain-rare-diseases"> </a></td><td>Rare Diseases</td><td>Rare Diseases study</td></tr><tr><td style="white-space:nowrap">not-applicable<a name="research-domain-not-applicable"> </a></td><td>Not Applicable</td><td>Not Applicable study</td></tr><tr><td style="white-space:nowrap">other<a name="research-domain-other"> </a></td><td>Other</td><td>Other study</td></tr></table></div>
+  </text>
+  <url value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+  <version value="0.1.0"/>
+  <name value="ResearchDomainCodeSystem"/>
+  <title value="Ferlab.bio CodeSystem/research-domain"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-15T20:25:17+00:00"/>
+  <publisher value="Ferlab.bio"/>
+  <contact>
+    <name value="Ferlab.bio"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://example.org/example-publisher"/>
+    </telecom>
+  </contact>
+  <description value="Research domain"/>
+  <caseSensitive value="false"/>
+  <content value="complete"/>
+  <count value="14"/>
+  <concept>
+    <code value="aging"/>
+    <display value="Aging study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="aging"/>
+      </use>
+      <value value="Aging study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="birth-defect"/>
+    <display value="Birth defect study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="birth-defect"/>
+      </use>
+      <value value="Birth defect study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="cancer"/>
+    <display value="Cancer study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="cancer"/>
+      </use>
+      <value value="cancer study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="circulatory-and-respiratory-health"/>
+    <display value="Circulatory and Respiratory Health study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="circulatory-and-respiratory-health"/>
+      </use>
+      <value value="Circulatory and Respiratory Health study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="general-health"/>
+    <display value="General Health"/>
+    <definition value="General Health study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="general-health"/>
+      </use>
+      <value value="General Health study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="infection-and-immunity"/>
+    <display value="Infection and Immunity study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="infection-and-immunity"/>
+      </use>
+      <value value="Infection and Immunity study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="musculoskeletal-health-and-arthritis"/>
+    <display value="Musculoskeletal Health and Arthritis study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="musculoskeletal-health-and-arthritis"/>
+      </use>
+      <value value="Musculoskeletal Health and Arthritis study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="neurodevelopmental-conditions"/>
+    <display value="Neurodevelopmental Conditions"/>
+    <definition value="Neurodevelopmental Conditions study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="neurodevelopmental-conditions"/>
+      </use>
+      <value value="Neurodevelopmental Conditions study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="neurosciences-mental-health-and-addiction"/>
+    <display value="Neurosciences, Mental Health and Addiction"/>
+    <definition value="Neurosciences, Mental Health and Addiction study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="neurosciences-mental-health-and-addiction"/>
+      </use>
+      <value value="Neurosciences, Mental Health and Addiction study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="nutrition-metabolism-and-diabetes"/>
+    <display value="Nutrition, Metabolism and Diabetes"/>
+    <definition value="Nutrition, Metabolism and Diabetes study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="nutrition-metabolism-and-diabetes"/>
+      </use>
+      <value value="Nutrition, Metabolism and Diabetes study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="population-genomics"/>
+    <display value="Population Genomics"/>
+    <definition value="Population Genomics study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="population-genomics"/>
+      </use>
+      <value value="Population Genomics study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="rare-diseases"/>
+    <display value="Rare Diseases"/>
+    <definition value="Rare Diseases study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="rare-diseases"/>
+      </use>
+      <value value="Rare Diseases study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="not-applicable"/>
+    <display value="Not Applicable"/>
+    <definition value="Not Applicable study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="not-applicable"/>
+      </use>
+      <value value="Not Applicable study"/>
+    </designation>
+  </concept>
+  <concept>
+    <code value="other"/>
+    <display value="Other"/>
+    <definition value="Other study"/>
+    <designation>
+      <use>
+        <system value="https://fhir.cqdg.ca/CodeSystem/research-domain"/>
+        <code value="other"/>
+      </use>
+      <value value="Other study"/>
+    </designation>
+  </concept>
+</CodeSystem>

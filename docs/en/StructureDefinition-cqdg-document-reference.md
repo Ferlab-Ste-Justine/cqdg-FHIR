@@ -1,0 +1,91 @@
+# Ferlab.bio StructureDefinition/cqdg-document-reference - v0.1.0
+
+## Resource Profile: Ferlab.bio StructureDefinition/cqdg-document-reference 
+
+**Usages:**
+
+* This Profile is not used by any profiles in this Specification
+
+You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/fhir.cqdg|current/StructureDefinition/StructureDefinition-cqdg-document-reference.json)
+
+### Formal Views of Profile Content
+
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+
+ 
+
+Other representations of profile: [CSV](../StructureDefinition-cqdg-document-reference.csv), [Excel](../StructureDefinition-cqdg-document-reference.xlsx), [Schematron](../StructureDefinition-cqdg-document-reference.sch) 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "StructureDefinition",
+  "id" : "cqdg-document-reference",
+  "url" : "https://fhir.cqdg.ca/StructureDefinition/cqdg-document-reference",
+  "version" : "0.1.0",
+  "name" : "CQDGDocumentReference",
+  "title" : "Ferlab.bio StructureDefinition/cqdg-document-reference",
+  "status" : "active",
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "A CQDG group",
+  "fhirVersion" : "4.0.1",
+  "mapping" : [{
+    "identity" : "workflow",
+    "uri" : "http://hl7.org/fhir/workflow",
+    "name" : "Workflow Pattern"
+  },
+  {
+    "identity" : "fhircomposition",
+    "uri" : "http://hl7.org/fhir/composition",
+    "name" : "FHIR Composition"
+  },
+  {
+    "identity" : "rim",
+    "uri" : "http://hl7.org/v3",
+    "name" : "RIM Mapping"
+  },
+  {
+    "identity" : "cda",
+    "uri" : "http://hl7.org/v3/cda",
+    "name" : "CDA (R2)"
+  },
+  {
+    "identity" : "w5",
+    "uri" : "http://hl7.org/fhir/fivews",
+    "name" : "FiveWs Pattern Mapping"
+  },
+  {
+    "identity" : "v2",
+    "uri" : "http://hl7.org/v2",
+    "name" : "HL7 v2 Mapping"
+  },
+  {
+    "identity" : "xds",
+    "uri" : "http://ihe.net/xds",
+    "name" : "XDS metadata equivalent"
+  }],
+  "kind" : "resource",
+  "abstract" : false,
+  "type" : "DocumentReference",
+  "baseDefinition" : "http://hl7.org/fhir/StructureDefinition/DocumentReference",
+  "derivation" : "constraint",
+  "differential" : {
+    "element" : [{
+      "id" : "DocumentReference",
+      "path" : "DocumentReference"
+    }]
+  }
+}
+
+```

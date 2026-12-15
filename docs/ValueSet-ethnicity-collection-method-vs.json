@@ -1,0 +1,28 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "ethnicity-collection-method-vs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet ethnicity-collection-method-vs</b></p><a name=\"ethnicity-collection-method-vs\"> </a><a name=\"hcethnicity-collection-method-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-ethnicity-collection-method.html\"><code>https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.1.0</span></li></ul></div>"
+  },
+  "url" : "https://fhir.cqdg.ca/ValueSet/ethnicity-collection-method-vs",
+  "version" : "0.1.0",
+  "name" : "EthnicityCollectionMethodVS",
+  "title" : "Ferlab.bio ValueSet/ethnicity-collection-method",
+  "status" : "active",
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "Ethnicity Collection Method ValueSet",
+  "compose" : {
+    "include" : [{
+      "system" : "https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method"
+    }]
+  }
+}

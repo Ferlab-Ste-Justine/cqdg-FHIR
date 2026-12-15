@@ -1,0 +1,2435 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.cqdg.ca/ImplementationGuide/fhir.cqdg> a fhir:ImplementationGuide ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "fhir.cqdg"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.cqdg</b></p><a name=\"fhir.cqdg\"> </a><a name=\"hcfhir.cqdg\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: en</p></div><h2>CQDG_FHIR_IG</h2><p>The official URL for this implementation guide is: </p><pre>https://fhir.cqdg.ca/ImplementationGuide/fhir.cqdg</pre></div>"
+  ] ;
+  fhir:ImplementationGuide.url [ fhir:value "https://fhir.cqdg.ca/ImplementationGuide/fhir.cqdg"] ;
+  fhir:ImplementationGuide.version [ fhir:value "0.1.0"] ;
+  fhir:ImplementationGuide.name [ fhir:value "CQDG_FHIR_IG"] ;
+  fhir:ImplementationGuide.status [ fhir:value "active"] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-15T20:25:17+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.publisher [ fhir:value "Ferlab.bio"] ;
+  fhir:ImplementationGuide.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "Ferlab.bio" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "http://example.org/example-publisher" ]
+     ]
+  ] ;
+  fhir:ImplementationGuide.packageId [ fhir:value "fhir.cqdg"] ;
+  fhir:ImplementationGuide.license [ fhir:value "CC0-1.0"] ;
+  fhir:ImplementationGuide.fhirVersion [
+     fhir:value "4.0.1" ;
+     fhir:index -1
+  ] ;
+  fhir:ImplementationGuide.dependsOn [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7tx" ] ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on HL7 Terminology" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7ext" ] ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_ca_baseline" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/ca/baseline/ImplementationGuide/hl7.fhir.ca.baseline" ;
+       fhir:link <http://hl7.org/fhir/ca/baseline/ImplementationGuide/hl7.fhir.ca.baseline>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.ca.baseline" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "1.0.2" ]
+  ] ;
+  fhir:ImplementationGuide.definition [
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency" ] ;
+       fhir:Extension.valueCode [ fhir:value "hl7.fhir.uv.tools.r4#1.3.1" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "copyrightyear" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "2022+" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "releaselabel" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "ci-build" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "autoload-resources" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid-template" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid-template" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-qa" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/qa" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-temp" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/pages" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-output" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "output" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-suppressed-warnings" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/ignoreWarnings.txt" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-history" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "https://fhir.cqdg.ca/history.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-md" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page-md.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-contact" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-context" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-copyright" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-jurisdiction" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-license" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-publisher" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-version" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-wg" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "active-tables" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "fmm-definition" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "http://hl7.org/fhir/versions.html#maturity" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "propagate-status" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "excludelogbinaryformat" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "tabbed-snapshots" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "i18n-default-lang" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "en" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ] ;
+     fhir:ImplementationGuide.definition.resource [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/cqdg-specimen-missing-codes> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/cqdg-specimen-missing-codes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CQDG Specimen Missing Codes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Codes for missing specimen data" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/cqdg-specimen-tissue-source-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/cqdg-specimen-tissue-source-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CQDG Specimen Tissue Source ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "ValueSet for specimen tissue source including NCIT and missing codes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/cqdg-tumor-normal-designation> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/cqdg-tumor-normal-designation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CQDG Tumor Normal Designation Codes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Codes for tumor normal designation" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/cqdg-tumor-normal-designation-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/cqdg-tumor-normal-designation-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CQDG Tumor Normal Designation ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "ValueSet for Tumor Normal Designation including CQDG codes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/age-at-onset> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/age-at-onset" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/age-at-onset" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Age At Onset" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/bioinfo-analysis-code> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/bioinfo-analysis-code" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/bioinformatics-analysis" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Bioinformatics analysis code" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/cause-of-death-codes> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/cause-of-death-codes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/cause-of-death" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Codes for cause of death" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/cqdg-dataset-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/cqdg-dataset-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/cqdg-dataset" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "CQDG study dataset code system" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/cqdg-observation-code> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/cqdg-observation-code" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/cqdg-observation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "CQDG Observation codes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/cqdg-study-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/cqdg-study-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/cqdg-study" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "CQDG study code system" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/data-category> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/data-category" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/data-category" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Data category" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/data-collection-method> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/data-collection-method" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/data-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Data category" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/data-type> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/data-type" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/data-type" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Data Type" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/disease-status> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/disease-status" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/disease-status" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Disease status code system" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/document-format> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/document-format" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/document-format" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Document format" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/duo-codes> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/duo-codes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/duo-codes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "DUO codes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/ethnicity> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/ethnicity" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/ethnicity" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized categories for documenting a participant's ethnic or cultural origin within clinical and research datasets." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/ethnicity-collection-method> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/ethnicity-collection-method" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/ethnicity-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized methods for collecting or recording a participant's ethnicity information in clinical and research settings." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/experimental-strategy> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/experimental-strategy" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/experimental-strategy" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Experimental strategy" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/family-type> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/family-type" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/family-type" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Family type" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/qc-gender> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/qc-gender" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/gender" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines gender concepts used in Ferlab.bio, including options for man, woman, other genders, and various missing or unknown statuses." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/gender-collection-method> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/gender-collection-method" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/gender-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines the possible methods by which a participant's gender information may be collected or recorded." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/genome-build> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/genome-build" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/genome-build" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Genome build" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/population> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/population" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/population" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Population" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/profiling-resolution> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/profiling-resolution" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/profiling-resolution" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Resolution at which the experiment profiles the sample." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/qc-race> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/qc-race" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/race" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized categories for documenting a participant's race within clinical and research datasets." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/race-collection-method> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/race-collection-method" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/race-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized methods for collecting or recording a participant's race information in clinical and research settings." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/relationship-to-proband> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/relationship-to-proband" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/relationship-to-proband" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "relationship to proband codes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/research-domain> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/research-domain" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/research-domain" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Research domain" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-platform> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/sequencing-experiment-platform" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/sequencing-experiment-platform" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sequencing experimental platform" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-selection> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/sequencing-experiment-selection" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/sequencing-experiment-selection" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Library selection method" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/sequencing-experiment-source> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/sequencing-experiment-source" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/sequencing-experiment-source" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Experimental category of the experiment (Genomics, Transcriptomics, Epigenomics, Proteomics, Multi-omic, Clinical)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/sex-at-birth> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/sex-at-birth" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/sex-at-birth" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized categories for documenting a participant's sex assigned at birth in clinical and research datasets." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/sex-at-birth-collection-method> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/sex-at-birth-collection-method" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/sex-at-birth-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized methods for collecting or recording a participant's sex assigned at birth in clinical and research contexts." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/study-design> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/study-design" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/study-design" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Data category" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/tumor-normal-designation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/tumor-normal-designation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Tumor normal designation" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/CodeSystem/vital-status> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/vital-status" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio CodeSystem/vital-status" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This code system defines standardized categories for documenting a participant's vital status in clinical and research datasets." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Condition/ConditionExample> ;
+         fhir:Reference.reference [ fhir:value "Condition/ConditionExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-condition" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg patient." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-condition" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-condition>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/DocumentReference/DocumentReferenceExample1> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/DocumentReferenceExample1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-document-reference1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Document Reference Example1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/DocumentReference/DocumentReferenceExample2> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/DocumentReferenceExample2" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-document-reference2" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Document Reference Example2" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Group" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Group/CQDGGroupExample> ;
+         fhir:Reference.reference [ fhir:value "Group/CQDGGroupExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-group" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg group" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-group" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-group>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Organization/OrganizationExample> ;
+         fhir:Reference.reference [ fhir:value "Organization/OrganizationExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-organization" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Organization Example" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Patient/PatientExample> ;
+         fhir:Reference.reference [ fhir:value "Patient/PatientExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-patient" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg patient." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-patient" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-patient>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "List" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/List/ExampleCQDGProgramGroup> ;
+         fhir:Reference.reference [ fhir:value "List/ExampleCQDGProgramGroup" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-program-list" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A Group resource example using the CQDG_Program profile" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-program" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-program>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ResearchStudy" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ResearchStudy/ResearchStudyExample> ;
+         fhir:Reference.reference [ fhir:value "ResearchStudy/ResearchStudyExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-study" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a research study." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-research-study" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-research-study>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Task/CQDGTaskExample> ;
+         fhir:Reference.reference [ fhir:value "Task/CQDGTaskExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-task" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Task" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Task/CQDGTaskLongReadExample> ;
+         fhir:Reference.reference [ fhir:value "Task/CQDGTaskLongReadExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-task-long-read" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg long-read Task (ONT adaptive sampling, de novo assembly)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Task/CQDGTaskMultiOmicExample> ;
+         fhir:Reference.reference [ fhir:value "Task/CQDGTaskMultiOmicExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/cqdg-task-multi-omic" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg multi-omic Task (single-nucleus RNA-seq + ATAC-seq)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Observation/ObservationCauseOfDeathExample> ;
+         fhir:Reference.reference [ fhir:value "Observation/ObservationCauseOfDeathExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/ObservationCauseOfDeath" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (cause of death)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/CQDGObservationCauseOfDeath" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationCauseOfDeath>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Observation/ObservationDiseaseStatusExample> ;
+         fhir:Reference.reference [ fhir:value "Observation/ObservationDiseaseStatusExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/ObservationDiseaseStatus" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (disease status)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/CQDGObservationDiseaseStatus" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationDiseaseStatus>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Observation/ObservationFamilyRelationshipExample> ;
+         fhir:Reference.reference [ fhir:value "Observation/ObservationFamilyRelationshipExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/ObservationFamilyRelationship" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (family relationship)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/CQDGObservationFamilyRelationship" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationFamilyRelationship>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Observation/ObservationPhenotypeExample> ;
+         fhir:Reference.reference [ fhir:value "Observation/ObservationPhenotypeExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/ObservationPhenotype" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (phenotype)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/CQDGObservationPhenotype" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationPhenotype>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Observation/ObservationTumorNormalDesignationExample> ;
+         fhir:Reference.reference [ fhir:value "Observation/ObservationTumorNormalDesignationExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/ObservationTumorNormalDesignation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (tumor normal designation)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/CQDGObservationTumorNormalDesignation" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationTumorNormalDesignation>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/Specimen/SpecimenExample> ;
+         fhir:Reference.reference [ fhir:value "Specimen/SpecimenExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Example/specimen1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://fhir.cqdg.ca/StructureDefinition/cqdg-specimen" ;
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-specimen>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/AccessLimitations> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/AccessLimitations" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/access-limitations" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Limitation of access to studies." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/AccessRequirements> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/AccessRequirements" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/access-requirement" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Requirements to access to studies." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/AgeAtEvent> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/AgeAtEvent" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/age-at-event" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Patient's age (in days since birth) at the time of death" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/AgeAtRecruitment> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/AgeAtRecruitment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/age-at-recruitment" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Patient's age (in days since birth) at the time of recruitment" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/AgeOfDeath> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/AgeOfDeath" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/age-of-death" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Patient's age (in days since birth) at the time of death" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CancerBiospecimenAnatomicLocation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CancerBiospecimenAnatomicLocation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/cancer-biospecimen-anatomic-location" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "cancer biospecimen anatomic location for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CancerBiospecimenType> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CancerBiospecimenType" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/CancerBiospecimenType" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension for selected NCIT codes from NCI Thesaurus." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/DataCategoryExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/DataCategoryExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/data-category" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Categories of data collected in this study (e.g. genomics, imaging…)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/StudyDesignExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/StudyDesignExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/data-category" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Overall design of study, including whether it is longitudinal and whether family members/unrelated controls are also enrolled." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/DataCollectionMethodExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/DataCollectionMethodExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/data-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Describes the data collection methods for the study." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/datasetExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/datasetExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/dataset" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "dataset for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/Ethnicity> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Ethnicity" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/ethnicity" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "ethnicity for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/expectedStudyContent> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/expectedStudyContent" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/expectedStudyContent" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "dataset for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/FileMd5SumExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/FileMd5SumExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/file-md5-sum" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "File MD5 Sum Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/FullSizeExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/FullSizeExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/full-size" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Full Size Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/Gender> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Gender" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/gender" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "gender for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/population-info> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/population-info" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/population-info" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Population Info Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/Race> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Race" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/race" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "race for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/research-program> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/research-program" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/research-program" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Research program metadata for Group resource" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/research-program-contact> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/research-program-contact" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/research-program-contact" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Contact details for a research program." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/research-program-partner> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/research-program-partner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/research-program-partner" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Partner details for a research program." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/research-program-related-artifact> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/research-program-related-artifact" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/research-program-related-artifact" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Represents a related artifact for a research program." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/SexAtBirth> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/SexAtBirth" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/sex-at-birth" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sex at birth for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/StableFileIdExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/StableFileIdExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/stable-file-id" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Stable path-based file identifier (FH)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/TumorHistologicalType> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/TumorHistologicalType" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/tumor-histological-type" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "tumor histological type for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/TumorNormalDesignation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/TumorNormalDesignation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/tumor-normal-designation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "tumor normal designation for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/VitalStatus> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/VitalStatus" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/vital-status" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "vital status for cqdg project" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-task> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Profile/cqdg-task" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "CQDG Task" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationCauseOfDeath> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CQDGObservationCauseOfDeath" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cause-of-death" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (cause of death)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-condition> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-condition" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A condition in CQDG" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-document-reference> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-document-reference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-document-reference" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A CQDG group" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-group> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-group" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-group" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A CQDG group" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-observation-group> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-observation-group" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-observation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg group" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-organization> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-organization" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A CQDG organization" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-patient> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-patient" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Patient" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-program> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-program" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-program" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A CQDG program" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-specimen> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/cqdg-research-study> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/cqdg-research-study" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/cqdg-study" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A research study in CQDG" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationDiseaseStatus> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CQDGObservationDiseaseStatus" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/disease-status" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg group" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationFamilyRelationship> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CQDGObservationFamilyRelationship" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/family-relationship" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (family relationship)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationPhenotype> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CQDGObservationPhenotype" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/phenotype" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation (phenotype)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/sampleExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/sampleExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/sample" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sequencing Experiment Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/sequencingExperimentExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/sequencingExperimentExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/sequencing-experiment" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sequencing Experiment Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/CQDGObservationTumorNormalDesignation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/CQDGObservationTumorNormalDesignation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/tumor-normal-designation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An example of a cqdg Observation Group" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/workflowExtension> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/workflowExtension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio StructureDefinition/workflow" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Workflow Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/access-limitation-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/access-limitation-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/access-limitation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Restriction on access" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/access-requirement-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/access-requirement-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/access-requirement" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Requirements before access" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/age-at-onset-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/age-at-onset-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/age-at-onset" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This value set includes age at onset codes from Human Phenotype Ontology." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/bioinfo-analysis-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/bioinfo-analysis-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/bioinfo-analysis" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Bioinfo Analysis ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/cause-of-death-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/cause-of-death-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/cause-of-death" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Cause of death" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/cqdg-observation-category> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/cqdg-observation-category" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/cqdg-observation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Observation ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/study-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/study-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/cqdg-study" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Study ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/data-category-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/data-category-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/data-category" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Data Category ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/data-collection-method-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/data-collection-method-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/data-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Data Collection Method ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/data-type-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/data-type-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/data-type" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Date Type ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/cqdg-diagnosis-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/cqdg-diagnosis-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/diagnosis" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Diagnosis ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/disease-status-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/disease-status-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/disease-status" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Disease Status ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/ethnicity-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/ethnicity-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/ethnicity" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Ethnicity ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/ethnicity-collection-method-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/ethnicity-collection-method-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/ethnicity-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Ethnicity Collection Method ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/experimental-strategy-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/experimental-strategy-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/experimental-strategy" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Experimental Strategy ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/family-type-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/family-type-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/family-type" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Family Type ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/file-format> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/file-format" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/file-format" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "File Format ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/qc-gender-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/qc-gender-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/gender" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Gender ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/gender-collection-method-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/gender-collection-method-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/gender-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Gender Collection Method ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/genome-build-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/genome-build-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/genome-build" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Genome Build ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/phenotype-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/phenotype-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/phenotype" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Phenotype ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/population-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/population-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/population" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Population ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/race-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/race-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/race" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Race ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/race-collection-method-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/race-collection-method-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/race-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Race Collection Method ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/relationship-to-proband-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/relationship-to-proband-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/relationship-to-proband" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Relationship To Proband ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/research-domain-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/research-domain-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/research-domain" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Study Domain ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/sex-at-birth-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/sex-at-birth-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/sex-at-birth" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sex At Birth ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/sex-at-birth-collection-method-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/sex-at-birth-collection-method-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/sex-at-birth-collection-method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sex At Birth Collection Method ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/study-design-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/study-design-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/study-design" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Study Design ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/tumor-normal-designation-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/tumor-normal-designation-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/tumor-normal-designation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Tumor Normal Designation ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/vital-status-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/vital-status-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio ValueSet/vital-status" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Vital Status ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/ncit-special-codes-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/ncit-special-codes-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NCIT Special Codes ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "ValueSet for selected NCIT codes from NCI Thesaurus." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/profiling-resolution-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/profiling-resolution-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Profiling Resolution" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profiling Resolution ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/Restricted> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Restricted" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Restricted" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Is the study restricted (no publicly shared data on individuals)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/sequencing-experiment-platform-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/sequencing-experiment-platform-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Sequencing Experiment Platform" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sequencing Experiment Platform ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/sequencing-experiment-selection-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/sequencing-experiment-selection-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Sequencing Experiment Selection" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sequencing Experiment Selection ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/ValueSet/sequencing-experiment-source-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/sequencing-experiment-source-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Sequencing Experiment Source" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Sequencing Experiment Source ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ] ;
+     fhir:ImplementationGuide.definition.page [
+       fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;
+       fhir:ImplementationGuide.definition.page.title [ fhir:value "Table of Contents" ] ;
+       fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ] ;
+       fhir:ImplementationGuide.definition.page.page [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Home" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ]
+     ] ;
+     fhir:ImplementationGuide.definition.parameter [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/capabilities" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/examples" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/extensions" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/models" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/operations" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/profiles" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/resources" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/vocabulary" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/maps" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/testing" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/history" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "fsh-generated/resources" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/assets" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/images" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-tx-cache" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input-cache/txcache" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://fhir.cqdg.ca/ImplementationGuide/fhir.cqdg.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

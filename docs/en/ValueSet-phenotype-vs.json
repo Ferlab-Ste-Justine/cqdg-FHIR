@@ -1,0 +1,29 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "phenotype-vs",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet phenotype-vs</b></p><a name=\"phenotype-vs\"> </a><a name=\"hcphenotype-vs\"> </a><ul><li>Include all codes defined in <code>http://purl.obolibrary.org/obo/hp.owl</code><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span></li></ul></div>"
+  },
+  "url" : "https://fhir.cqdg.ca/ValueSet/phenotype-vs",
+  "version" : "0.1.0",
+  "name" : "PhenotypeVS",
+  "title" : "Ferlab.bio ValueSet/phenotype",
+  "status" : "active",
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "Phenotype ValueSet",
+  "compose" : {
+    "include" : [{
+      "system" : "http://purl.obolibrary.org/obo/hp.owl"
+    }]
+  }
+}

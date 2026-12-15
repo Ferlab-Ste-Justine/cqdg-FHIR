@@ -1,0 +1,136 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "data-category",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem data-category</b></p><a name=\"data-category\"> </a><a name=\"hcdata-category\"> </a><p>This case-sensitive code system <code>https://fhir.cqdg.ca/CodeSystem/data-category</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>French (fr)</b></td></tr><tr><td style=\"white-space:nowrap\">genomics<a name=\"data-category-genomics\"> </a></td><td>Genomics</td><td>Génomique</td></tr><tr><td style=\"white-space:nowrap\">imaging<a name=\"data-category-imaging\"> </a></td><td>Imaging</td><td>Imagerie</td></tr><tr><td style=\"white-space:nowrap\">clinical<a name=\"data-category-clinical\"> </a></td><td>Clinical</td><td>Clinique</td></tr><tr><td style=\"white-space:nowrap\">transcriptomics<a name=\"data-category-transcriptomics\"> </a></td><td>Transcriptomics</td><td>Transcriptomique</td></tr><tr><td style=\"white-space:nowrap\">proteomics<a name=\"data-category-proteomics\"> </a></td><td>Proteomics</td><td>Protéomique</td></tr><tr><td style=\"white-space:nowrap\">epigenomics<a name=\"data-category-epigenomics\"> </a></td><td>Epigenomics</td><td>Épigénomique</td></tr><tr><td style=\"white-space:nowrap\">multi-omic<a name=\"data-category-multi-omic\"> </a></td><td>Multi-omic</td><td>Multi-omique</td></tr><tr><td style=\"white-space:nowrap\">metabolomics<a name=\"data-category-metabolomics\"> </a></td><td>Metabolomics</td><td>Métabolomique</td></tr><tr><td style=\"white-space:nowrap\">other<a name=\"data-category-other\"> </a></td><td>Other</td><td>Autre</td></tr></table></div>"
+  },
+  "url" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+  "version" : "0.1.0",
+  "name" : "DataCategory",
+  "title" : "Ferlab.bio CodeSystem/data-category",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2026-12-15T20:25:17+00:00",
+  "publisher" : "Ferlab.bio",
+  "contact" : [{
+    "name" : "Ferlab.bio",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://example.org/example-publisher"
+    }]
+  }],
+  "description" : "Data category",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 9,
+  "concept" : [{
+    "code" : "genomics",
+    "display" : "Genomics",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "genomics"
+      },
+      "value" : "Génomique"
+    }]
+  },
+  {
+    "code" : "imaging",
+    "display" : "Imaging",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "imaging"
+      },
+      "value" : "Imagerie"
+    }]
+  },
+  {
+    "code" : "clinical",
+    "display" : "Clinical",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "clinical"
+      },
+      "value" : "Clinique"
+    }]
+  },
+  {
+    "code" : "transcriptomics",
+    "display" : "Transcriptomics",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "transcriptomics"
+      },
+      "value" : "Transcriptomique"
+    }]
+  },
+  {
+    "code" : "proteomics",
+    "display" : "Proteomics",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "proteomics"
+      },
+      "value" : "Protéomique"
+    }]
+  },
+  {
+    "code" : "epigenomics",
+    "display" : "Epigenomics",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "epigenomics"
+      },
+      "value" : "Épigénomique"
+    }]
+  },
+  {
+    "code" : "multi-omic",
+    "display" : "Multi-omic",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "multi-omic"
+      },
+      "value" : "Multi-omique"
+    }]
+  },
+  {
+    "code" : "metabolomics",
+    "display" : "Metabolomics",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "metabolomics"
+      },
+      "value" : "Métabolomique"
+    }]
+  },
+  {
+    "code" : "other",
+    "display" : "Other",
+    "designation" : [{
+      "language" : "fr",
+      "use" : {
+        "system" : "https://fhir.cqdg.ca/CodeSystem/data-category",
+        "code" : "other"
+      },
+      "value" : "Autre"
+    }]
+  }]
+}

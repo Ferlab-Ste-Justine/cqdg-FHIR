@@ -1,0 +1,1841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="fhir.cqdg"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide fhir.cqdg</b></p><a name="fhir.cqdg"> </a><a name="hcfhir.cqdg"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><h2>CQDG_FHIR_IG</h2><p>The official URL for this implementation guide is: </p><pre>https://fhir.cqdg.ca/ImplementationGuide/fhir.cqdg</pre></div>
+  </text>
+  <url value="https://fhir.cqdg.ca/ImplementationGuide/fhir.cqdg"/>
+  <version value="0.1.0"/>
+  <name value="CQDG_FHIR_IG"/>
+  <status value="active"/>
+  <date value="2026-12-15T20:25:17+00:00"/>
+  <publisher value="Ferlab.bio"/>
+  <contact>
+    <name value="Ferlab.bio"/>
+    <telecom>
+      <system value="url"/>
+      <value value="http://example.org/example-publisher"/>
+    </telecom>
+  </contact>
+  <packageId value="fhir.cqdg"/>
+  <license value="CC0-1.0"/>
+  <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7tx">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r4"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_ca_baseline">
+    <uri value="http://hl7.org/fhir/ca/baseline/ImplementationGuide/hl7.fhir.ca.baseline"/>
+    <packageId value="hl7.fhir.ca.baseline"/>
+    <version value="1.0.2"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="copyrightyear"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2022+"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="releaselabel"/>
+      </extension>
+      <extension url="value">
+        <valueString value="ci-build"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="autoload-resources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-qa"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/qa"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-temp"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/pages"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-output"/>
+      </extension>
+      <extension url="value">
+        <valueString value="output"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-suppressed-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/ignoreWarnings.txt"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-history"/>
+      </extension>
+      <extension url="value">
+        <valueString value="https://fhir.cqdg.ca/history.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-md"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page-md.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-contact"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-context"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-copyright"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-jurisdiction"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-license"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-publisher"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-version"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-wg"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="active-tables"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="fmm-definition"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="propagate-status"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludelogbinaryformat"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="tabbed-snapshots"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-default-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="en"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cqdg-specimen-missing-codes"/>
+      </reference>
+      <name value="CQDG Specimen Missing Codes"/>
+      <description value="Codes for missing specimen data"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/cqdg-specimen-tissue-source-vs"/>
+      </reference>
+      <name value="CQDG Specimen Tissue Source ValueSet"/>
+      <description value="ValueSet for specimen tissue source including NCIT and missing codes"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cqdg-tumor-normal-designation"/>
+      </reference>
+      <name value="CQDG Tumor Normal Designation Codes"/>
+      <description value="Codes for tumor normal designation"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/cqdg-tumor-normal-designation-vs"/>
+      </reference>
+      <name value="CQDG Tumor Normal Designation ValueSet"/>
+      <description value="ValueSet for Tumor Normal Designation including CQDG codes"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/age-at-onset"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/age-at-onset"/>
+      <description value="Age At Onset"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/bioinfo-analysis-code"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/bioinformatics-analysis"/>
+      <description value="Bioinformatics analysis code"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cause-of-death-codes"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/cause-of-death"/>
+      <description value="Codes for cause of death"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cqdg-dataset-cs"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/cqdg-dataset"/>
+      <description value="CQDG study dataset code system"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cqdg-observation-code"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/cqdg-observation"/>
+      <description value="CQDG Observation codes"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cqdg-study-cs"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/cqdg-study"/>
+      <description value="CQDG study code system"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/data-category"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/data-category"/>
+      <description value="Data category"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/data-collection-method"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/data-collection-method"/>
+      <description value="Data category"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/data-type"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/data-type"/>
+      <description value="Data Type"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/disease-status"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/disease-status"/>
+      <description value="Disease status code system"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/document-format"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/document-format"/>
+      <description value="Document format"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/duo-codes"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/duo-codes"/>
+      <description value="DUO codes"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/ethnicity"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/ethnicity"/>
+      <description value="This code system defines standardized categories for documenting a participant's ethnic or cultural origin within clinical and research datasets."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/ethnicity-collection-method"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/ethnicity-collection-method"/>
+      <description value="This code system defines standardized methods for collecting or recording a participant's ethnicity information in clinical and research settings."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/experimental-strategy"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/experimental-strategy"/>
+      <description value="Experimental strategy"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/family-type"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/family-type"/>
+      <description value="Family type"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/qc-gender"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/gender"/>
+      <description value="This code system defines gender concepts used in Ferlab.bio, including options for man, woman, other genders, and various missing or unknown statuses."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/gender-collection-method"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/gender-collection-method"/>
+      <description value="This code system defines the possible methods by which a participant's gender information may be collected or recorded."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/genome-build"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/genome-build"/>
+      <description value="Genome build"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/population"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/population"/>
+      <description value="Population"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/profiling-resolution"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/profiling-resolution"/>
+      <description value="Resolution at which the experiment profiles the sample."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/qc-race"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/race"/>
+      <description value="This code system defines standardized categories for documenting a participant's race within clinical and research datasets."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/race-collection-method"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/race-collection-method"/>
+      <description value="This code system defines standardized methods for collecting or recording a participant's race information in clinical and research settings."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/relationship-to-proband"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/relationship-to-proband"/>
+      <description value="relationship to proband codes"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/research-domain"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/research-domain"/>
+      <description value="Research domain"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sequencing-experiment-platform"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/sequencing-experiment-platform"/>
+      <description value="Sequencing experimental platform"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sequencing-experiment-selection"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/sequencing-experiment-selection"/>
+      <description value="Library selection method"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sequencing-experiment-source"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/sequencing-experiment-source"/>
+      <description value="Experimental category of the experiment (Genomics, Transcriptomics, Epigenomics, Proteomics, Multi-omic, Clinical)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sex-at-birth"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/sex-at-birth"/>
+      <description value="This code system defines standardized categories for documenting a participant's sex assigned at birth in clinical and research datasets."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/sex-at-birth-collection-method"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/sex-at-birth-collection-method"/>
+      <description value="This code system defines standardized methods for collecting or recording a participant's sex assigned at birth in clinical and research contexts."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/study-design"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/study-design"/>
+      <description value="Data category"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/tumor-normal-designation"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/tumor-normal-designation"/>
+      <description value="Tumor normal designation"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/vital-status"/>
+      </reference>
+      <name value="Ferlab.bio CodeSystem/vital-status"/>
+      <description value="This code system defines standardized categories for documenting a participant's vital status in clinical and research datasets."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/ConditionExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-condition"/>
+      <description value="An example of a cqdg patient."/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/cqdg-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/DocumentReferenceExample1"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-document-reference1"/>
+      <description value="Document Reference Example1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/DocumentReferenceExample2"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-document-reference2"/>
+      <description value="Document Reference Example2"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Group"/>
+      </extension>
+      <reference>
+        <reference value="Group/CQDGGroupExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-group"/>
+      <description value="An example of a cqdg group"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/cqdg-group"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/OrganizationExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-organization"/>
+      <description value="Organization Example"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/PatientExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-patient"/>
+      <description value="An example of a cqdg patient."/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/cqdg-patient"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="List"/>
+      </extension>
+      <reference>
+        <reference value="List/ExampleCQDGProgramGroup"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-program-list"/>
+      <description value="A Group resource example using the CQDG_Program profile"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/cqdg-program"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ResearchStudy"/>
+      </extension>
+      <reference>
+        <reference value="ResearchStudy/ResearchStudyExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-study"/>
+      <description value="An example of a research study."/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/cqdg-research-study"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/CQDGTaskExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-task"/>
+      <description value="An example of a cqdg Task"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/CQDGTaskLongReadExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-task-long-read"/>
+      <description value="An example of a cqdg long-read Task (ONT adaptive sampling, de novo assembly)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/CQDGTaskMultiOmicExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/cqdg-task-multi-omic"/>
+      <description value="An example of a cqdg multi-omic Task (single-nucleus RNA-seq + ATAC-seq)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ObservationCauseOfDeathExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/ObservationCauseOfDeath"/>
+      <description value="An example of a cqdg Observation (cause of death)"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/CQDGObservationCauseOfDeath"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ObservationDiseaseStatusExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/ObservationDiseaseStatus"/>
+      <description value="An example of a cqdg Observation (disease status)"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/CQDGObservationDiseaseStatus"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ObservationFamilyRelationshipExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/ObservationFamilyRelationship"/>
+      <description value="An example of a cqdg Observation (family relationship)"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/CQDGObservationFamilyRelationship"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ObservationPhenotypeExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/ObservationPhenotype"/>
+      <description value="An example of a cqdg Observation (phenotype)"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/CQDGObservationPhenotype"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ObservationTumorNormalDesignationExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/ObservationTumorNormalDesignation"/>
+      <description value="An example of a cqdg Observation (tumor normal designation)"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/CQDGObservationTumorNormalDesignation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/SpecimenExample"/>
+      </reference>
+      <name value="Ferlab.bio Example/specimen1"/>
+      <description value="An example of a specimen"/>
+      <exampleCanonical value="https://fhir.cqdg.ca/StructureDefinition/cqdg-specimen"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/AccessLimitations"/>
+      </reference>
+      <name value="Ferlab.bio Extension/access-limitations"/>
+      <description value="Limitation of access to studies."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/AccessRequirements"/>
+      </reference>
+      <name value="Ferlab.bio Extension/access-requirement"/>
+      <description value="Requirements to access to studies."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/AgeAtEvent"/>
+      </reference>
+      <name value="Ferlab.bio Extension/age-at-event"/>
+      <description value="Patient's age (in days since birth) at the time of death"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/AgeAtRecruitment"/>
+      </reference>
+      <name value="Ferlab.bio Extension/age-at-recruitment"/>
+      <description value="Patient's age (in days since birth) at the time of recruitment"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/AgeOfDeath"/>
+      </reference>
+      <name value="Ferlab.bio Extension/age-of-death"/>
+      <description value="Patient's age (in days since birth) at the time of death"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CancerBiospecimenAnatomicLocation"/>
+      </reference>
+      <name value="Ferlab.bio Extension/cancer-biospecimen-anatomic-location"/>
+      <description value="cancer biospecimen anatomic location for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CancerBiospecimenType"/>
+      </reference>
+      <name value="Ferlab.bio Extension/CancerBiospecimenType"/>
+      <description value="Extension for selected NCIT codes from NCI Thesaurus."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/DataCategoryExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/data-category"/>
+      <description value="Categories of data collected in this study (e.g. genomics, imaging…)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/StudyDesignExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/data-category"/>
+      <description value="Overall design of study, including whether it is longitudinal and whether family members/unrelated controls are also enrolled."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/DataCollectionMethodExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/data-collection-method"/>
+      <description value="Describes the data collection methods for the study."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/datasetExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/dataset"/>
+      <description value="dataset for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/Ethnicity"/>
+      </reference>
+      <name value="Ferlab.bio Extension/ethnicity"/>
+      <description value="ethnicity for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/expectedStudyContent"/>
+      </reference>
+      <name value="Ferlab.bio Extension/expectedStudyContent"/>
+      <description value="dataset for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/FileMd5SumExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/file-md5-sum"/>
+      <description value="File MD5 Sum Extension"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/FullSizeExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/full-size"/>
+      <description value="Full Size Extension"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/Gender"/>
+      </reference>
+      <name value="Ferlab.bio Extension/gender"/>
+      <description value="gender for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/population-info"/>
+      </reference>
+      <name value="Ferlab.bio Extension/population-info"/>
+      <description value="Population Info Extension"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/Race"/>
+      </reference>
+      <name value="Ferlab.bio Extension/race"/>
+      <description value="race for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/research-program"/>
+      </reference>
+      <name value="Ferlab.bio Extension/research-program"/>
+      <description value="Research program metadata for Group resource"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/research-program-contact"/>
+      </reference>
+      <name value="Ferlab.bio Extension/research-program-contact"/>
+      <description value="Contact details for a research program."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/research-program-partner"/>
+      </reference>
+      <name value="Ferlab.bio Extension/research-program-partner"/>
+      <description value="Partner details for a research program."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/research-program-related-artifact"/>
+      </reference>
+      <name value="Ferlab.bio Extension/research-program-related-artifact"/>
+      <description value="Represents a related artifact for a research program."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/SexAtBirth"/>
+      </reference>
+      <name value="Ferlab.bio Extension/sex-at-birth"/>
+      <description value="Sex at birth for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/StableFileIdExtension"/>
+      </reference>
+      <name value="Ferlab.bio Extension/stable-file-id"/>
+      <description value="Stable path-based file identifier (FH)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/TumorHistologicalType"/>
+      </reference>
+      <name value="Ferlab.bio Extension/tumor-histological-type"/>
+      <description value="tumor histological type for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/TumorNormalDesignation"/>
+      </reference>
+      <name value="Ferlab.bio Extension/tumor-normal-designation"/>
+      <description value="tumor normal designation for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/VitalStatus"/>
+      </reference>
+      <name value="Ferlab.bio Extension/vital-status"/>
+      <description value="vital status for cqdg project"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-task"/>
+      </reference>
+      <name value="Ferlab.bio Profile/cqdg-task"/>
+      <description value="CQDG Task"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CQDGObservationCauseOfDeath"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cause-of-death"/>
+      <description value="An example of a cqdg Observation (cause of death)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-condition"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-condition"/>
+      <description value="A condition in CQDG"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-document-reference"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-document-reference"/>
+      <description value="A CQDG group"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-group"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-group"/>
+      <description value="A CQDG group"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-observation-group"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-observation"/>
+      <description value="An example of a cqdg group"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-organization"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-organization"/>
+      <description value="A CQDG organization"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-patient"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-patient"/>
+      <description value="An example of a cqdg Patient"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-program"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-program"/>
+      <description value="A CQDG program"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-specimen"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-specimen"/>
+      <description value="An example of a cqdg Specimen"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/cqdg-research-study"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/cqdg-study"/>
+      <description value="A research study in CQDG"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CQDGObservationDiseaseStatus"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/disease-status"/>
+      <description value="An example of a cqdg group"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CQDGObservationFamilyRelationship"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/family-relationship"/>
+      <description value="An example of a cqdg Observation (family relationship)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CQDGObservationPhenotype"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/phenotype"/>
+      <description value="An example of a cqdg Observation (phenotype)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/sampleExtension"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/sample"/>
+      <description value="Sequencing Experiment Extension"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/sequencingExperimentExtension"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/sequencing-experiment"/>
+      <description value="Sequencing Experiment Extension"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/CQDGObservationTumorNormalDesignation"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/tumor-normal-designation"/>
+      <description value="An example of a cqdg Observation Group"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/workflowExtension"/>
+      </reference>
+      <name value="Ferlab.bio StructureDefinition/workflow"/>
+      <description value="Workflow Extension"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/access-limitation-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/access-limitation"/>
+      <description value="Restriction on access"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/access-requirement-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/access-requirement"/>
+      <description value="Requirements before access"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/age-at-onset-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/age-at-onset"/>
+      <description value="This value set includes age at onset codes from Human Phenotype Ontology."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/bioinfo-analysis-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/bioinfo-analysis"/>
+      <description value="Bioinfo Analysis ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/cause-of-death-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/cause-of-death"/>
+      <description value="Cause of death"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/cqdg-observation-category"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/cqdg-observation"/>
+      <description value="Observation ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/study-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/cqdg-study"/>
+      <description value="Study ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/data-category-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/data-category"/>
+      <description value="Data Category ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/data-collection-method-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/data-collection-method"/>
+      <description value="Data Collection Method ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/data-type-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/data-type"/>
+      <description value="Date Type ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/cqdg-diagnosis-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/diagnosis"/>
+      <description value="Diagnosis ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/disease-status-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/disease-status"/>
+      <description value="Disease Status ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/ethnicity-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/ethnicity"/>
+      <description value="Ethnicity ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/ethnicity-collection-method-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/ethnicity-collection-method"/>
+      <description value="Ethnicity Collection Method ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/experimental-strategy-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/experimental-strategy"/>
+      <description value="Experimental Strategy ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/family-type-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/family-type"/>
+      <description value="Family Type ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/file-format"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/file-format"/>
+      <description value="File Format ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/qc-gender-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/gender"/>
+      <description value="Gender ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/gender-collection-method-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/gender-collection-method"/>
+      <description value="Gender Collection Method ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/genome-build-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/genome-build"/>
+      <description value="Genome Build ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/phenotype-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/phenotype"/>
+      <description value="Phenotype ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/population-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/population"/>
+      <description value="Population ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/race-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/race"/>
+      <description value="Race ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/race-collection-method-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/race-collection-method"/>
+      <description value="Race Collection Method ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/relationship-to-proband-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/relationship-to-proband"/>
+      <description value="Relationship To Proband ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/research-domain-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/research-domain"/>
+      <description value="Study Domain ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sex-at-birth-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/sex-at-birth"/>
+      <description value="Sex At Birth ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sex-at-birth-collection-method-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/sex-at-birth-collection-method"/>
+      <description value="Sex At Birth Collection Method ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/study-design-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/study-design"/>
+      <description value="Study Design ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/tumor-normal-designation-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/tumor-normal-designation"/>
+      <description value="Tumor Normal Designation ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vital-status-vs"/>
+      </reference>
+      <name value="Ferlab.bio ValueSet/vital-status"/>
+      <description value="Vital Status ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/ncit-special-codes-vs"/>
+      </reference>
+      <name value="NCIT Special Codes ValueSet"/>
+      <description value="ValueSet for selected NCIT codes from NCI Thesaurus."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/profiling-resolution-vs"/>
+      </reference>
+      <name value="Profiling Resolution"/>
+      <description value="Profiling Resolution ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/Restricted"/>
+      </reference>
+      <name value="Restricted"/>
+      <description value="Is the study restricted (no publicly shared data on individuals)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sequencing-experiment-platform-vs"/>
+      </reference>
+      <name value="Sequencing Experiment Platform"/>
+      <description value="Sequencing Experiment Platform ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sequencing-experiment-selection-vs"/>
+      </reference>
+      <name value="Sequencing Experiment Selection"/>
+      <description value="Sequencing Experiment Selection ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/sequencing-experiment-source-vs"/>
+      </reference>
+      <name value="Sequencing Experiment Source"/>
+      <description value="Sequencing Experiment Source ValueSet"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <page>
+      <nameUrl value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <nameUrl value="index.html"/>
+        <title value="Home"/>
+        <generation value="markdown"/>
+      </page>
+    </page>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/maps"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/assets"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>

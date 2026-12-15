@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Group xmlns="http://hl7.org/fhir">
+  <id value="CQDGGroupExample"/>
+  <meta>
+    <profile value="https://fhir.cqdg.ca/StructureDefinition/cqdg-group"/>
+    <profile value="https://fhir.cqdg.ca/StructureDefinition/CQDGGroup"/>
+    <tag>
+      <code value="CAG"/>
+    </tag>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml">
+  <table class="narrative-table">
+    <tbody>
+<tr>
+
+
+<th colspan="2" scope="row" class="row-header"><a name="metadata"> </a>Metadata</th>
+
+
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Type</th>
+
+
+
+<td class="content-container">Person</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Actual</th>
+
+
+
+<td class="content-container">true</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Code</th>
+
+
+
+<td class="content-container">
+    Case - affected relative
+
+
+</td>
+
+
+</tr>
+
+
+<tr>
+
+
+<th scope="row" class="row-header">Quantity</th>
+
+
+
+<td class="content-container">3</td>
+
+
+</tr>
+
+
+
+
+<tr>
+  <th colspan="2" scope="row" class="row-header">Generated using version 0.5.8 of the sample-content-ig Liquid templates</th>
+</tr>
+
+    </tbody>
+  </table>
+</div>
+  </text>
+  <identifier>
+    <use value="official"/>
+  </identifier>
+  <type value="person"/>
+  <actual value="true"/>
+  <code>
+    <coding>
+      <display value="Case - affected relative"/>
+    </coding>
+  </code>
+  <quantity value="3"/>
+  <member>
+    <entity>
+      <reference value="Patient/PatientExample"/>
+    </entity>
+  </member>
+</Group>

@@ -3,10 +3,10 @@ set -euo pipefail
 
 
 mkdir -p scripts
-PUBLISHER_VERSION=3.0.9
+PUBLISHER_VERSION=3.0.11
 # SHA-256 of publisher.jar for PUBLISHER_VERSION; update both together.
 # Matches the "digest" shown for the asset on the GitHub release page.
-PUBLISHER_SHA256=4f111b071ae3045c041b01f2da0444df80d7784285c3848584db5acf04e7abb0
+PUBLISHER_SHA256=7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b
 SUSHI_VERSION=3.21.1
 JEKYLL_VERSION=4.4.1
 

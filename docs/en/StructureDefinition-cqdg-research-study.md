@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-cqdg-research-stu
   "name" : "CQDGResearchStudy",
   "title" : "Ferlab.bio StructureDefinition/cqdg-study",
   "status" : "active",
-  "date" : "2026-12-15T20:25:17+00:00",
+  "date" : "2026-12-17T20:08:12+00:00",
   "publisher" : "Ferlab.bio",
   "contact" : [{
     "name" : "Ferlab.bio",

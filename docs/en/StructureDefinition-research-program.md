@@ -34,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-research-program.
   "name" : "ResearchProgram",
   "title" : "Ferlab.bio Extension/research-program",
   "status" : "active",
-  "date" : "2026-12-15T20:25:17+00:00",
+  "date" : "2026-12-17T20:08:12+00:00",
   "publisher" : "Ferlab.bio",
   "contact" : [{
     "name" : "Ferlab.bio",

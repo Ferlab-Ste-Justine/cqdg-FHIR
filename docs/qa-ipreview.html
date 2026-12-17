@@ -162,7 +162,7 @@
 This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact           <a href="https://www.snomed.org/get-snomed">https://www.snomed.org/get-snomed</a>
  or           <a href="mailto:info@snomed.org">info@snomed.org</a>
 .          <div id="ipp_1" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+             <button data-fhir-target="ipp_1" data-fhir-action="show-usage" data-fhir-source="ipp2_1" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -196,7 +196,7 @@ This material contains content that is copyright of SNOMED International. Implem
           Package fhir.cqdg#0.1.0 based on FHIR 4.0.1.
           Generated 
   
-    2026-12-15
+    2026-12-17
   
 
           
@@ -215,336 +215,6 @@ This material contains content that is copyright of SNOMED International. Implem
              
                 Creative Commons 0
          (        <a href="searchform.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctCQDGObservationCauseOfDeathMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-CQDGObservationCauseOfDeath-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctCQDGObservationDiseaseStatusMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-CQDGObservationDiseaseStatus-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctCQDGObservationFamilyRelationshipMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-CQDGObservationFamilyRelationship-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctCQDGObservationPhenotypeMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-CQDGObservationPhenotype-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctCQDGObservationTumorNormalDesignationMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-CQDGObservationTumorNormalDesignation-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-conditionMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-condition-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-document-referenceMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-document-reference-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-groupMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-group-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-observation-groupMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-observation-group-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-organizationMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-organization-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-patientMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-patient-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-programMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-program-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-research-studyMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-research-study-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-specimenMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-specimen-mappings.html">src</a>
-)
-      </li>
-      <li>
-  // c91a731e-f625-4ce9-ba61-de1d89c78972
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctcqdg-taskMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
- (        <a href="en/StructureDefinition-cqdg-task-mappings.html">src</a>
 )
       </li>
       <li>
@@ -649,8 +319,8 @@ CQDG_FHIR_IG - Local Development build (v0.1.0) built by the FHIR (HL7&reg; FHIR
           Package fhir.cqdg#0.1.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-15 20:25:00 +0000">
-    2026-12-15
+            <span title="2026-12-17 20:08:00 +0000">
+    2026-12-17
   </span>
 
 
@@ -752,7 +422,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l1339">​</a>
+          <a name="l1337">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs</a>
 
@@ -769,7 +439,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l2117">​</a>
+          <a name="l2113">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs" class="unchangedStyle">https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs</a>
 
@@ -786,7 +456,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l5944">​</a>
+          <a name="l5938">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs</a>
 
@@ -803,7 +473,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l7605">​</a>
+          <a name="l7597">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs</a>
 
@@ -820,7 +490,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l8380">​</a>
+          <a name="l8370">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs" class="unchangedStyle">https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs</a>
 
@@ -837,7 +507,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l12207">​</a>
+          <a name="l12195">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs">https://fhir.cqdg.ca/CodeSystem/cause-of-death-vs</a>
 
@@ -955,7 +625,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l1339">​</a>
+          <a name="l1337">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs</a>
 
@@ -972,7 +642,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l2117">​</a>
+          <a name="l2113">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs" class="unchangedStyle">https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs</a>
 
@@ -989,7 +659,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l5944">​</a>
+          <a name="l5938">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs</a>
 
@@ -1006,7 +676,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l7605">​</a>
+          <a name="l7597">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs</a>
 
@@ -1023,7 +693,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l8380">​</a>
+          <a name="l8370">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs" class="unchangedStyle">https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs</a>
 
@@ -1040,7 +710,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">fhir.cqdg.ca</a>
         </td>
         <td>
-          <a name="l12207">​</a>
+          <a name="l12195">​</a>
 
                 <a href="https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs">https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs</a>
 
@@ -1072,7 +742,7 @@ The codes SHALL be taken from            <a href="https://fhir.cqdg.ca/CodeSyste
           <a href="http://wiki.ihe.net/index.php/Category:DocShare" title="XDS metadata equivalent">XDS metadata equivalent</a>
           <a name="xds"> </a>
           <span style="float: right">
-<a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a>          </span>
+<a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a>          </span>
         </td>
       </tr>
       <tr>

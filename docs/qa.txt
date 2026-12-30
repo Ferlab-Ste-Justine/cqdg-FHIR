@@ -1,10 +1,10 @@
 CQDG_FHIR_IG : Validation Results
 =========================================
 
-err = 65, warn = 230, info = 58, broken links = 30
-IG Publisher Version: 3.0.11
-Generated Thu Dec 17 20:10:09 UTC 2026. FHIR version 4.0.1 for fhir.cqdg#0.1.0 (canonical = https://fhir.cqdg.ca)
- Build Errors : 31 / 6 / 0
+err = 65, warn = 232, info = 59, broken links = 50
+IG Publisher Version: 3.0.11 Out of date - current version is 3.0.12
+Generated Wed Dec 30 18:56:15 UTC 2026. FHIR version 4.0.1 for fhir.cqdg#0.1.0 (canonical = https://fhir.cqdg.ca)
+ Build Errors : 51 / 6 / 0
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/CodeSystem-age-at-onset : 0 / 1 / 1
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/CodeSystem-bioinfo-analysis-code : 0 / 1 / 1
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/CodeSystem-cause-of-death-codes : 0 / 1 / 1
@@ -75,6 +75,7 @@ Generated Thu Dec 17 20:10:09 UTC 2026. FHIR version 4.0.1 for fhir.cqdg#0.1.0 (
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-Gender : 0 / 1 / 2
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-Race : 0 / 1 / 2
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-Restricted : 0 / 1 / 2
+ /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-SampleSourceFraction : 0 / 2 / 2
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-SexAtBirth : 0 / 1 / 2
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-StableFileIdExtension : 0 / 2 / 2
  /home/runner/work/cqdg-FHIR/cqdg-FHIR/fsh-generated/resources/StructureDefinition-StudyDesignExtension : 0 / 1 / 2
@@ -178,6 +179,26 @@ ERROR: en/StructureDefinition-CQDGObservationTumorNormalDesignation.html#/html/b
 ERROR: en/StructureDefinition-CQDGObservationTumorNormalDesignation.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2456, column 9: The link 'https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs' for "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs" cannot be resolved
 ERROR: en/StructureDefinition-CQDGObservationTumorNormalDesignation.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2795, column 155: The link 'https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs' for "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs" cannot be resolved
 ERROR: en/StructureDefinition-CQDGObservationTumorNormalDesignation.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 3203, column 9: The link 'https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs' for "https://fhir.cqdg.ca/CodeSystem/tumor-normal-designation-vs" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-document-reference-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/span/a at Line 458, column 288: The link 'ValueSet-v3-ActCode.html' for "v3 Code System ActCode" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-document-reference.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 758, column 150: The link 'ValueSet-v3-ActCode.html' for "v3 Code System ActCode" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-document-reference.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1013, column 9: The link 'ValueSet-v3-ActCode.html' for "v3 Code System ActCode" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-document-reference.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1712, column 150: The link 'ValueSet-v3-ActCode.html' for "v3 Code System ActCode" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-document-reference.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1965, column 9: The link 'ValueSet-v3-ActCode.html' for "v3 Code System ActCode" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/span/a at Line 517, column 318: The link 'ValueSet-v2-0916.html' for "hl7VS-relevantClincialInformation" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/span/a at Line 583, column 382: The link 'ValueSet-v2-0371.html' for "hl7VS-additivePreservative" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen-definitions.html#/html/body/div/div/div/div/div/div/div/table/tr/td/span/a at Line 588, column 318: The link 'ValueSet-v2-0493.html' for "hl7VS-specimenCondition" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 944, column 181: The link 'ValueSet-v2-0916.html' for "hl7VS-relevantClincialInformation" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1058, column 155: The link 'ValueSet-v2-0371.html' for "hl7VS-additivePreservative" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1073, column 142: The link 'ValueSet-v2-0493.html' for "hl7VS-specimenCondition" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1278, column 9: The link 'ValueSet-v2-0916.html' for "hl7VS-relevantClincialInformation" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1342, column 9: The link 'ValueSet-v2-0371.html' for "hl7VS-additivePreservative" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 1362, column 9: The link 'ValueSet-v2-0493.html' for "hl7VS-specimenCondition" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2262, column 181: The link 'ValueSet-v2-0916.html' for "hl7VS-relevantClincialInformation" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2376, column 155: The link 'ValueSet-v2-0371.html' for "hl7VS-additivePreservative" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2391, column 142: The link 'ValueSet-v2-0493.html' for "hl7VS-specimenCondition" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2594, column 9: The link 'ValueSet-v2-0916.html' for "hl7VS-relevantClincialInformation" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2658, column 9: The link 'ValueSet-v2-0371.html' for "hl7VS-additivePreservative" cannot be resolved
+ERROR: en/StructureDefinition-cqdg-specimen.html#/html/body/div/div/div/div/div/div/div/div/div/table/tr/td/a at Line 2678, column 9: The link 'ValueSet-v2-0493.html' for "hl7VS-specimenCondition" cannot be resolved
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
@@ -593,6 +614,12 @@ INFORMATION: Resource: The resource StructureDefinition/Race could usefully have
 == fsh-generated/resources/StructureDefinition-Restricted.json ==
 WARNING: StructureDefinition/Restricted: StructureDefinition.context[0]: Review the extension type for Restricted: extensions should not have a context of Element unless it's really intended that they can be used anywhere
 INFORMATION: Resource: The resource StructureDefinition/Restricted could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-SampleSourceFraction.json ==
+WARNING: StructureDefinition/SampleSourceFraction: StructureDefinition.context[0]: Review the extension type for SampleSourceFraction: extensions should not have a context of Element unless it's really intended that they can be used anywhere
+INFORMATION: Resource: The resource StructureDefinition/SampleSourceFraction could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'https://fhir.cqdg.ca/StructureDefinition/SampleSourceFraction'): The Implementation Guide contains no examples for this extension
 
 
 == fsh-generated/resources/StructureDefinition-SexAtBirth.json ==

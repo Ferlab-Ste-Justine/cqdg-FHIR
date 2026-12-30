@@ -13,7 +13,7 @@
   "version" : "0.1.0",
   "name" : "CQDG_FHIR_IG",
   "status" : "active",
-  "date" : "2026-12-17T20:08:12+00:00",
+  "date" : "2026-12-30T18:54:24+00:00",
   "publisher" : "Ferlab.bio",
   "contact" : [{
     "name" : "Ferlab.bio",
@@ -33,7 +33,7 @@
     }],
     "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
     "packageId" : "hl7.terminology.r4",
-    "version" : "7.5.0"
+    "version" : "7.6.0"
   },
   {
     "id" : "hl7ext",
@@ -1578,6 +1578,22 @@
       },
       "name" : "Ferlab.bio Extension/research-program-related-artifact",
       "description" : "Represents a related artifact for a research program.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-SampleSourceFraction.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/SampleSourceFraction"
+      },
+      "name" : "Ferlab.bio Extension/SampleSourceFraction",
+      "description" : "Fraction of the collected material from which the sample was extracted (e.g. plasma, PBMC). Applies to the sample Specimen, not to the biospecimen (cqdg-specimen).",
       "exampleBoolean" : false
     },
     {

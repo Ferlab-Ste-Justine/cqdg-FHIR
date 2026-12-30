@@ -17,7 +17,7 @@
   fhir:ImplementationGuide.version [ fhir:value "0.1.0"] ;
   fhir:ImplementationGuide.name [ fhir:value "CQDG_FHIR_IG"] ;
   fhir:ImplementationGuide.status [ fhir:value "active"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-17T20:08:12+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-30T18:54:24+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Ferlab.bio"] ;
   fhir:ImplementationGuide.contact [
      fhir:index -1 ;
@@ -47,7 +47,7 @@
        fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.6.0" ]
   ], [
      fhir:index -1 ;
      fhir:Element.id [ fhir:value "hl7ext" ] ;
@@ -1510,6 +1510,20 @@
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/research-program-related-artifact" ] ;
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Represents a related artifact for a research program." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://fhir.cqdg.ca/StructureDefinition/SampleSourceFraction> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/SampleSourceFraction" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Ferlab.bio Extension/SampleSourceFraction" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Fraction of the collected material from which the sample was extracted (e.g. plasma, PBMC). Applies to the sample Specimen, not to the biospecimen (cqdg-specimen)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index -1 ;

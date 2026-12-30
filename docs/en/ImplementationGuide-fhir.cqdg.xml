@@ -10,7 +10,7 @@
   <version value="0.1.0"/>
   <name value="CQDG_FHIR_IG"/>
   <status value="active"/>
-  <date value="2026-12-17T20:08:12+00:00"/>
+  <date value="2026-12-30T18:54:24+00:00"/>
   <publisher value="Ferlab.bio"/>
   <contact>
     <name value="Ferlab.bio"/>
@@ -28,7 +28,7 @@
     </extension>
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r4"/>
-    <version value="7.5.0"/>
+    <version value="7.6.0"/>
   </dependsOn>
   <dependsOn id="hl7ext">
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
@@ -1105,6 +1105,17 @@
       </reference>
       <name value="Ferlab.bio Extension/research-program-related-artifact"/>
       <description value="Represents a related artifact for a research program."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/SampleSourceFraction"/>
+      </reference>
+      <name value="Ferlab.bio Extension/SampleSourceFraction"/>
+      <description value="Fraction of the collected material from which the sample was extracted (e.g. plasma, PBMC). Applies to the sample Specimen, not to the biospecimen (cqdg-specimen)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

@@ -5,6 +5,7 @@
  **References** 
 
 * [Ferlab.bio Extension/cancer-biospecimen-anatomic-location](StructureDefinition-CancerBiospecimenAnatomicLocation.md)
+* [Ferlab.bio Extension/SampleSourceFraction](StructureDefinition-SampleSourceFraction.md)
 * [Ferlab.bio Extension/tumor-histological-type](StructureDefinition-TumorHistologicalType.md)
 * [Ferlab.bio StructureDefinition/cqdg-specimen](StructureDefinition-cqdg-specimen.md)
 
@@ -33,7 +34,7 @@ No Expansion for this valueset (Unknown Code System)
   "name" : "CQDGSpecimenTissueSourceVS",
   "title" : "CQDG Specimen Tissue Source ValueSet",
   "status" : "active",
-  "date" : "2026-12-17T20:08:12+00:00",
+  "date" : "2026-12-30T18:54:24+00:00",
   "publisher" : "Ferlab.bio",
   "contact" : [{
     "name" : "Ferlab.bio",

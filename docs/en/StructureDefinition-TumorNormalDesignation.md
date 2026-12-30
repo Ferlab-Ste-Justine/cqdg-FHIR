@@ -34,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-TumorNormalDesign
   "name" : "TumorNormalDesignation",
   "title" : "Ferlab.bio Extension/tumor-normal-designation",
   "status" : "active",
-  "date" : "2026-12-17T20:08:12+00:00",
+  "date" : "2026-12-30T18:54:24+00:00",
   "publisher" : "Ferlab.bio",
   "contact" : [{
     "name" : "Ferlab.bio",

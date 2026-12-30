@@ -74,6 +74,7 @@
 [ResearchProgramContact]: StructureDefinition-research-program-contact.html
 [ResearchProgramPartner]: StructureDefinition-research-program-partner.html
 [ResearchProgramRelatedArtifact]: StructureDefinition-research-program-related-artifact.html
+[SampleSourceFraction]: StructureDefinition-SampleSourceFraction.html
 [SexAtBirth]: StructureDefinition-SexAtBirth.html
 [StableFileIdExtension]: StructureDefinition-StableFileIdExtension.html
 [TumorHistologicalType]: StructureDefinition-TumorHistologicalType.html

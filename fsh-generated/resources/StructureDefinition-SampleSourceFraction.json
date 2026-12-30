@@ -1,0 +1,72 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "SampleSourceFraction",
+  "url": "https://fhir.cqdg.ca/StructureDefinition/SampleSourceFraction",
+  "name": "SampleSourceFraction",
+  "title": "Ferlab.bio Extension/SampleSourceFraction",
+  "status": "active",
+  "description": "Fraction of the collected material from which the sample was extracted (e.g. plasma, PBMC). Applies to the sample Specimen, not to the biospecimen (cqdg-specimen).",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Element"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "Ferlab.bio Extension/SampleSourceFraction",
+        "definition": "Fraction of the collected material from which the sample was extracted (e.g. plasma, PBMC). Applies to the sample Specimen, not to the biospecimen (cqdg-specimen)."
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.cqdg.ca/StructureDefinition/SampleSourceFraction"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "type",
+              "path": "$this"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        },
+        "min": 1
+      },
+      {
+        "id": "Extension.value[x]:valueCodeableConcept",
+        "path": "Extension.value[x]",
+        "sliceName": "valueCodeableConcept",
+        "min": 1,
+        "max": "1",
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "valueSet": "https://fhir.cqdg.ca/ValueSet/cqdg-specimen-tissue-source-vs"
+        }
+      }
+    ]
+  }
+}
